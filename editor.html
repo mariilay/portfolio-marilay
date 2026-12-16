@@ -30,9 +30,9 @@ video{width:100%;max-height:50vh;margin-top:.5rem;border-radius:.6rem;background
 <p>Escolha a categoria, o vídeo e publique. O link do portfólio continua o mesmo; o vídeo novo aparece nele em alguns minutos.</p>
 
 <label>Seu usuário do GitHub</label>
-<input id="owner" placeholder="ex.: marilay" autocomplete="username">
+<input id="owner" value="mariilay" autocomplete="username">
 <label>Nome do repositório</label>
-<input id="repo" placeholder="ex.: portfolio-marilay">
+<input id="repo" value="portfolio-marilay">
 <label>Chave de acesso do GitHub (token)</label>
 <input id="token" type="password" placeholder="cole aqui — fica só nesta aba">
 <small>Crie em github.com → Settings → Developer settings → Fine-grained tokens, só para este repositório, com permissão Contents: Read and write. Nunca compartilhe essa chave.</small>
@@ -74,7 +74,7 @@ video{width:100%;max-height:50vh;margin-top:.5rem;border-radius:.6rem;background
 "use strict";
 const $ = id => document.getElementById(id);
 ["owner","repo"].forEach(id => {
-  $(id).value = localStorage.getItem("portfolio-" + id) || "";
+  $(id).value = localStorage.getItem("portfolio-" + id) || $(id).value;
   $(id).addEventListener("change", () => localStorage.setItem("portfolio-" + id, $(id).value.trim()));
 });
 $("file").addEventListener("change", () => {
