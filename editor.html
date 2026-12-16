@@ -15,6 +15,13 @@ button:disabled{opacity:.5} #status{white-space:pre-wrap;margin-top:1rem} small{
 textarea{min-height:8rem;resize:vertical}
 h2{color:#ff2e7e;font-size:1.25rem;margin-top:2.5rem;border-top:2px solid #ffd9e9;padding-top:1.5rem}
 video{width:100%;max-height:50vh;margin-top:.5rem;border-radius:.6rem;background:#000}
+#feedback-drop{margin-top:.5rem;border:2px dashed #ff2e7e;border-radius:.8rem;background:#fff2f7;
+  padding:1.25rem;text-align:center;color:#666;cursor:pointer}
+#feedback-drop:focus{outline:3px solid #ffd9e9}
+#feedback-previews{display:grid;grid-template-columns:repeat(auto-fill,minmax(7rem,1fr));gap:.75rem;margin-top:.75rem}
+#feedback-previews figure{margin:0}
+#feedback-previews img{width:100%;border:2px solid #222;border-radius:.5rem;display:block}
+#feedback-previews button{margin-top:.3rem;padding:.35rem;font-size:.8rem;background:#222}
 </style>
 </head>
 <body>
@@ -52,15 +59,15 @@ video{width:100%;max-height:50vh;margin-top:.5rem;border-radius:.6rem;background
 
 <button id="publish">Publicar no portfólio</button>
 <p id="status" role="status"></p>
-<h2>Adicionar feedback de marca 💬</h2>
-<p>Cole somente um feedback real que a marca enviou sobre o seu trabalho. Ele aparece na seção “O que as marcas dizem”, no mesmo link do portfólio.</p>
-<label>Nome da marca</label>
+<h2>Colar print de feedback de marca 📌</h2>
+<p>Cole os prints das respostas das marcas. Eles entram no quadro “O que as marcas dizem”, logo depois do Além do Play, no mesmo link do portfólio.</p>
+<label>Nome da marca (opcional, aparece embaixo do print)</label>
 <input id="feedback-brand" placeholder="ex.: nome da marca">
-<label>Equipe ou cargo (opcional)</label>
-<input id="feedback-role" placeholder="ex.: Equipe de marketing">
-<label>Feedback recebido</label>
-<textarea id="feedback-text" placeholder="Cole aqui as palavras da marca…"></textarea>
-<button id="publish-feedback">Publicar feedback no portfólio</button>
+<label>Print do feedback</label>
+<div id="feedback-drop" tabindex="0">Clique aqui e cole o print com <strong>Ctrl+V</strong><br><small>ou toque pra escolher a imagem do celular/computador. Pode colar vários, um de cada vez.</small></div>
+<input id="feedback-file" type="file" accept="image/*" multiple hidden>
+<div id="feedback-previews"></div>
+<button id="publish-feedback">Publicar print(s) no quadro</button>
 <p id="feedback-status" role="status"></p>
 </main>
 <script>
@@ -127,22 +134,63 @@ $("publish").addEventListener("click", async () => {
   } finally { btn.disabled = false; }
 });
 
+let feedbackImages = [];
+function renderFeedbackPreviews() {
+  const box = $("feedback-previews");
+  box.innerHTML = "";
+  feedbackImages.forEach((file, i) => {
+    const fig = document.createElement("figure");
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(file);
+    img.alt = "Print de feedback " + (i + 1);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = "Remover";
+    btn.addEventListener("click", () => { feedbackImages.splice(i, 1); renderFeedbackPreviews(); });
+    fig.append(img, btn);
+    box.append(fig);
+  });
+}
+function addFeedbackImages(files) {
+  [...files].filter(f => f.type.startsWith("image/")).forEach(f => feedbackImages.push(f));
+  renderFeedbackPreviews();
+  if (feedbackImages.length) $("feedback-status").textContent = feedbackImages.length + " print(s) pronto(s) pra publicar 💖";
+}
+$("feedback-drop").addEventListener("click", () => $("feedback-file").click());
+$("feedback-file").addEventListener("change", e => { addFeedbackImages(e.target.files); e.target.value = ""; });
+document.addEventListener("paste", e => {
+  const files = [...(e.clipboardData || {}).files || []];
+  if (files.length) { e.preventDefault(); addFeedbackImages(files); }
+});
+$("feedback-drop").addEventListener("dragover", e => e.preventDefault());
+$("feedback-drop").addEventListener("drop", e => { e.preventDefault(); addFeedbackImages(e.dataTransfer.files); });
+
 $("publish-feedback").addEventListener("click", async () => {
   const status = $("feedback-status"), btn = $("publish-feedback");
   try {
     if (!$("owner").value.trim() || !$("repo").value.trim() || !$("token").value.trim()) throw new Error("Preencha usuário, repositório e chave do GitHub no topo da página.");
+    if (!feedbackImages.length) throw new Error("Cole ou escolha pelo menos um print de feedback.");
     const brand = $("feedback-brand").value.trim();
-    const text = $("feedback-text").value.trim();
-    if (!brand || !text) throw new Error("Preencha o nome da marca e o feedback recebido.");
     btn.disabled = true;
-    status.textContent = "Publicando o feedback…";
+    const paths = [];
+    for (let i = 0; i < feedbackImages.length; i++) {
+      const file = feedbackImages[i];
+      if (file.size > 20 * 1024 * 1024) throw new Error("Print maior que 20 MB: tire um print menor e tente de novo.");
+      const ext = (file.type.split("/")[1] || "png").replace("jpeg", "jpg");
+      const path = "assets/feedbacks/feedback-" + Date.now().toString(36) + "-" + (i + 1) + "." + ext;
+      status.textContent = "Enviando print " + (i + 1) + " de " + feedbackImages.length + "…";
+      await putFile(path, await file.arrayBuffer(), "Print de feedback" + (brand ? " de " + brand : ""));
+      paths.push(path);
+    }
+    status.textContent = "Colocando no quadro…";
     const current = await api("/contents/feedbacks.json");
     const data = JSON.parse(decodeURIComponent(escape(atob(current.content.replace(/\n/g,"")))));
     data.feedbacks = data.feedbacks || [];
-    data.feedbacks.push({ brand, role: $("feedback-role").value.trim(), text });
-    await putFile("feedbacks.json", new TextEncoder().encode(JSON.stringify(data, null, 2)).buffer, "Adicionar feedback de " + brand, current.sha);
-    status.textContent = "Pronto! 💖 O feedback entra no mesmo link do portfólio em alguns minutos.";
-    $("feedback-brand").value = ""; $("feedback-role").value = ""; $("feedback-text").value = "";
+    paths.forEach(path => data.feedbacks.push({ brand, image: path }));
+    await putFile("feedbacks.json", new TextEncoder().encode(JSON.stringify(data, null, 2)).buffer, "Adicionar print(s) de feedback" + (brand ? " de " + brand : ""), current.sha);
+    status.textContent = "Pronto! 💖 O(s) print(s) entra(m) no quadro do portfólio em alguns minutos, no mesmo link.";
+    feedbackImages = []; renderFeedbackPreviews();
+    $("feedback-brand").value = "";
   } catch (e) {
     status.textContent = "Não deu: " + e.message;
   } finally { btn.disabled = false; }

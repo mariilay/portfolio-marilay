@@ -348,34 +348,32 @@ video.player{width:100%;height:100%;object-fit:cover;background:#000;display:blo
 .order .close-wa{margin-top:1rem;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink);
   border-radius:999px;background:var(--pink);color:#fff;padding:.85rem 1.5rem;font-weight:600;
   text-decoration:none;box-shadow:4px 4px 0 var(--ink);min-height:3rem}
-/* Brand feedbacks */
+/* Brand feedbacks: quadro de prints */
 .feedbacks{background:linear-gradient(160deg,var(--pink-soft),var(--white) 62%);overflow:hidden}
 .feedbacks .lead{max-width:38rem}
-.feedback-grid{list-style:none;margin:3rem 0 0;padding:0;display:grid;gap:1.5rem}
-@media(min-width:768px){.feedback-grid{grid-template-columns:repeat(3,1fr)}}
-.feedback-card{position:relative;height:100%;padding:2.4rem 1.6rem 1.6rem;background:var(--white)}
-@media(min-width:768px){
-  .feedback-grid li:nth-child(3n+1) .feedback-card{transform:rotate(-1.2deg)}
-  .feedback-grid li:nth-child(3n+2) .feedback-card{transform:translateY(1.25rem)}
-  .feedback-grid li:nth-child(3n) .feedback-card{transform:rotate(1.2deg)}
-}
-.feedback-card.placeholder{border-style:dashed;background:rgba(255,255,255,.72);box-shadow:5px 5px 0 var(--pink-light)}
-.feedback-quote{position:absolute;top:-1.35rem;left:1.35rem;width:2.7rem;height:2.7rem;border-radius:50%;
-  border:2px solid var(--ink);background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;
-  font-family:var(--font-script);font-size:2rem;line-height:1;box-shadow:3px 3px 0 var(--ink)}
-.feedback-status{display:inline-block;border:2px solid var(--ink);border-radius:999px;background:var(--pink-light);
-  padding:.25rem .75rem;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-.feedback-text{margin:1.1rem 0 0;font-size:1.02rem;line-height:1.7;font-weight:500;color:rgba(17,17,17,.88)}
-.feedback-card.placeholder .feedback-text{color:var(--muted)}
-.feedback-brand{display:flex;align-items:center;gap:.85rem;margin-top:1.5rem;padding-top:1.15rem;
-  border-top:2px solid var(--pink-light)}
-.feedback-avatar{flex:0 0 auto;width:3.25rem;height:3.25rem;border-radius:50%;border:2px solid var(--ink);
-  background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;
-  font-family:var(--font-display);font-weight:800;font-size:1.25rem;box-shadow:3px 3px 0 var(--ink)}
-.feedback-card.placeholder .feedback-avatar{background:var(--pink-light);color:var(--pink)}
-.feedback-brand-name{margin:0;font-family:var(--font-display);font-weight:800;font-size:1.05rem}
-.feedback-brand-role{margin:.15rem 0 0;font-size:.86rem;color:var(--muted);font-weight:600}
-.feedback-note{margin:3rem 0 0;text-align:center;font-family:var(--font-hand);font-size:1.45rem;color:var(--pink)}
+.feedback-board{list-style:none;margin:3rem 0 0;padding:2rem 1.25rem;display:grid;gap:1.75rem;
+  background:rgba(255,255,255,.55);border:2px solid var(--ink);border-radius:1.5rem;
+  box-shadow:8px 8px 0 var(--pink-light)}
+@media(min-width:640px){.feedback-board{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.feedback-board{grid-template-columns:repeat(3,1fr);padding:2.5rem}}
+.feedback-print{position:relative;margin:0;padding:.85rem .85rem 1rem;background:var(--white);
+  border:2px solid var(--ink);border-radius:.9rem;box-shadow:5px 5px 0 var(--ink)}
+.feedback-board li:nth-child(3n+1) .feedback-print{transform:rotate(-1.4deg)}
+.feedback-board li:nth-child(3n+2) .feedback-print{transform:rotate(1deg)}
+.feedback-board li:nth-child(3n) .feedback-print{transform:rotate(-.6deg)}
+.feedback-print::before{content:"";position:absolute;top:-.8rem;left:50%;transform:translateX(-50%) rotate(-2deg);
+  width:5.5rem;height:1.6rem;background:rgba(255,182,213,.75);border:1px dashed rgba(17,17,17,.25);border-radius:.25rem;z-index:1}
+.feedback-print a{display:block;border-radius:.55rem;overflow:hidden}
+.feedback-print img{display:block;width:100%;height:auto;border-radius:.55rem}
+.feedback-print figcaption{margin-top:.8rem;text-align:center;font-family:var(--font-hand);
+  font-size:1.35rem;line-height:1.15;color:var(--pink)}
+.feedback-print.placeholder{border-style:dashed;background:rgba(255,255,255,.72);
+  box-shadow:5px 5px 0 var(--pink-light);min-height:15rem;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:.6rem;text-align:center;padding:2rem 1.25rem}
+.feedback-print.placeholder .pin{font-size:2rem;color:var(--pink)}
+.feedback-print.placeholder p{margin:0;color:var(--muted);font-weight:600;line-height:1.55}
+.feedback-text{margin:0;font-size:1.02rem;line-height:1.7;font-weight:500;color:rgba(17,17,17,.88)}
+.feedback-note{margin:2rem 0 0;text-align:center;font-family:var(--font-hand);font-size:1.45rem;color:var(--pink)}
 /* Final + footer */
 .final{background:var(--pink);color:#fff;text-align:center}
 .final .script{color:#fff}
@@ -1635,7 +1633,7 @@ function galleryHtml(c) {
 function formatsHtml(c) {
   var tx = c.texts;
   return '<section class="soft" id="formatos"><div class="wrap"><div class="reveal">' +
-    tag("06", tx.sectionFormats) +
+    tag("07", tx.sectionFormats) +
     '<p class="kicker-script">' + esc(tx.formatsKicker) + "</p>" +
     '<h2 class="title">' + esc(tx.formatsHeading) + ' <span class="accent">' +
     esc(tx.formatsHeadingAccent) + "</span></h2></div>" +
@@ -1664,7 +1662,7 @@ function formatsHtml(c) {
 function stepsHtml(c) {
   var tx = c.texts;
   return '<section class="soft" style="padding-top:0"><div class="wrap"><div class="reveal">' +
-    tag("07", tx.sectionSteps) +
+    tag("08", tx.sectionSteps) +
     '<p class="kicker-script">' + esc(tx.stepsKicker) + "</p>" +
     '<h2 class="title">' + esc(tx.stepsHeading) + ' <span class="accent">' +
     esc(tx.stepsHeadingAccent) + "</span></h2></div>" +
@@ -1701,7 +1699,7 @@ function pricesHtml(c) {
       esc(tx.packageCta) + "</a></div></li>";
   }).join("");
   return '<section id="pacotes"><div class="wrap"><div class="reveal">' +
-    tag("08", tx.sectionPrices) +
+    tag("09", tx.sectionPrices) +
     '<p class="kicker-script">' + esc(tx.pricesKicker) + "</p>" +
     '<h2 class="title">' + esc(tx.pricesHeading) + ' <span class="accent">' +
     esc(tx.pricesHeadingAccent) + "</span></h2></div>" +
@@ -1786,40 +1784,39 @@ function renderBuilder(c) {
 
 function feedbacksHtml() {
   var items = (window.FEEDBACKS || []).filter(function (f) {
-    return f && String(f.brand || "").trim() && String(f.text || "").trim();
+    return f && (String(f.image || "").trim() || String(f.text || "").trim());
   });
   var cards;
   if (items.length) {
     cards = items.map(function (f) {
-      var brand = String(f.brand).trim();
-      return '<li><article class="card lift feedback-card reveal">' +
-        '<span class="feedback-quote" aria-hidden="true">&ldquo;</span>' +
-        '<p class="feedback-text">' + esc(f.text) + "</p>" +
-        '<footer class="feedback-brand"><span class="feedback-avatar" aria-hidden="true">' +
-        esc(brand.charAt(0).toUpperCase()) + '</span><div>' +
-        '<p class="feedback-brand-name">' + esc(brand) + "</p>" +
-        (f.role ? '<p class="feedback-brand-role">' + esc(f.role) + "</p>" : "") +
-        "</div></footer></article></li>";
+      var brand = String(f.brand || "").trim();
+      var caption = brand ? '<figcaption>' + esc(brand) + "</figcaption>" : "";
+      if (String(f.image || "").trim()) {
+        return '<li><figure class="feedback-print reveal">' +
+          '<a href="' + esc(f.image) + '" target="_blank" rel="noreferrer" aria-label="Abrir print de feedback' +
+          (brand ? " da marca " + esc(brand) : "") + ' em tamanho maior">' +
+          '<img src="' + esc(f.image) + '" alt="Print de feedback' +
+          (brand ? " da marca " + esc(brand) : " de marca") + '" loading="lazy"></a>' +
+          caption + "</figure></li>";
+      }
+      return '<li><figure class="feedback-print reveal"><blockquote class="feedback-text">' +
+        esc(f.text) + "</blockquote>" + caption + "</figure></li>";
     }).join("");
   } else {
     cards = [1, 2, 3].map(function (n) {
-      return '<li><article class="card lift feedback-card placeholder reveal" aria-label="Espaço editável para feedback de marca ' + n + '">' +
-        '<span class="feedback-quote" aria-hidden="true">&ldquo;</span>' +
-        '<span class="feedback-status">Espaço editável</span>' +
-        '<p class="feedback-text">Cole aqui um feedback real recebido de uma marca sobre o trabalho da Mari.</p>' +
-        '<footer class="feedback-brand"><span class="feedback-avatar" aria-hidden="true">&#10084;</span><div>' +
-        '<p class="feedback-brand-name">Nome da marca</p>' +
-        '<p class="feedback-brand-role">Equipe ou cargo (opcional)</p>' +
-        "</div></footer></article></li>";
+      return '<li><figure class="feedback-print placeholder reveal" aria-label="Espaço para print de feedback de marca ' + n + '">' +
+        '<span class="pin" aria-hidden="true">&#128204;</span>' +
+        "<p>Espaço pro print<br>do feedback da marca</p>" +
+        "</figure></li>";
     }).join("");
   }
   return '<section class="feedbacks" id="feedbacks"><div class="wrap">' +
-    '<div class="reveal">' + tag("09", "Feedbacks") +
+    '<div class="reveal">' + tag("06", "Feedbacks") +
     '<p class="kicker-script">boas marcas. histórias reais.</p>' +
     '<h2 class="title">O que as marcas <span class="accent">dizem</span></h2>' +
-    '<p class="lead">Um espaço para registrar, com as palavras das próprias marcas, como foi criar comigo.</p></div>' +
-    '<ul class="feedback-grid">' + cards + "</ul>" +
-    (items.length ? "" : '<p class="feedback-note">Mari, preencha estes espaços pelo editor de atualização &#10084;</p>') +
+    '<p class="lead">Um quadro com os prints das respostas das marcas sobre o meu trabalho, do jeitinho que elas mandaram.</p></div>' +
+    '<ul class="feedback-board">' + cards + "</ul>" +
+    (items.length ? "" : '<p class="feedback-note">Mari, cole os prints pelo editor de atualização &#10084;</p>') +
     "</div></section>";
 }
 
@@ -1857,7 +1854,7 @@ function topBarHtml(c) {
   var tx = c.texts;
   var nav = [
     ["#sobre", tx.navAbout], ["#trabalho", tx.navWork], ["#essencia", tx.navEssence],
-    ["#formatos", tx.navFormats], ["#pacotes", tx.navPrices], ["#feedbacks", "Feedbacks"]
+    ["#feedbacks", "Feedbacks"], ["#formatos", tx.navFormats], ["#pacotes", tx.navPrices]
   ].map(function (item) {
     return '<a href="' + item[0] + '">' + esc(item[1]) + "</a>";
   }).join("");
@@ -1878,8 +1875,8 @@ function render() {
   document.getElementById("app").innerHTML =
     topBarHtml(c) + "<main>" +
     heroHtml(c) + tickerHtml(c) + brandsHtml(c) + aboutHtml(c) +
-    featuredHtml(c) + workHtml(c) + essenceHtml(c) + galleryHtml(c) +
-    formatsHtml(c) + stepsHtml(c) + pricesHtml(c) + feedbacksHtml() + finalHtml(c) +
+    featuredHtml(c) + workHtml(c) + essenceHtml(c) + galleryHtml(c) + feedbacksHtml() +
+    formatsHtml(c) + stepsHtml(c) + pricesHtml(c) + finalHtml(c) +
     "</main>" + footerHtml(c);
   renderWork(c);
   renderBuilder(c);
