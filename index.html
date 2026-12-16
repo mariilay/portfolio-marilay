@@ -1,0 +1,2064 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Portfólio da Marilay Rodrigues — influenciadora e UGC Creator de beleza, moda, cabelo e lifestyle em São Paulo. Vídeos por nicho, marcas, pacotes e valores.">
+<link rel="icon" href="data:,">
+<title>Portfólio Marilay — Influencer &amp; UGC Creator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Gochi+Hand&family=Playfair+Display:ital,wght@1,500;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ff2e7e; --pink-light:#ffd9e9; --pink-soft:#fff2f7;
+  --ink:#111111; --white:#ffffff; --muted:rgba(17,17,17,.68);
+  --font-display:"Bricolage Grotesque","Archivo",sans-serif;
+  --font-body:"Archivo",system-ui,sans-serif;
+  --font-script:"Playfair Display",Georgia,serif;
+  --font-hand:"Gochi Hand","Comic Sans MS",cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font-body);background:var(--white);color:var(--ink);overflow-x:clip;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;min-height:2.25rem}
+.wrap{max-width:72rem;margin:0 auto;padding-left:1rem;padding-right:1rem}
+section{padding:4rem 0}
+.font-display{font-family:var(--font-display);font-weight:800;letter-spacing:-.01em}
+.script{font-family:var(--font-script);font-style:italic;color:var(--pink)}
+.hand{font-family:var(--font-hand)}
+h2.title{font-family:var(--font-display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(2.1rem,6vw,3.7rem);line-height:1.02;margin:.75rem 0 0}
+h2.title .accent{color:var(--pink)}
+.kicker-script{font-family:var(--font-script);font-style:italic;color:var(--pink);
+  font-size:clamp(1.7rem,4.5vw,2.6rem);margin:1.25rem 0 0;line-height:1.1}
+.tag{display:flex;align-items:center;gap:.75rem;font-size:13px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+.tag .num{background:var(--ink);color:#fff;border-radius:999px;padding:.25rem .75rem;font-size:12px;letter-spacing:.05em}
+.tag .line{height:2px;flex:1;background:var(--pink-light)}
+.tag.light{color:var(--pink-light)} .tag.light .line{background:rgba(255,255,255,.25)}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:22px;
+  box-shadow:5px 5px 0 var(--pink-light)}
+.lift{transition:transform .25s ease,box-shadow .25s ease}
+.lift:hover{transform:translateY(-3px)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;border:2px solid var(--ink);
+  padding:.8rem 1.6rem;font-weight:700;text-decoration:none;min-height:2.75rem}
+.btn-pink{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn-white{background:var(--white);color:var(--ink)}
+.btn-black{background:var(--ink);color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal-in{opacity:1;transform:none}
+@keyframes marquee-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes marquee-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes spin-slow{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes float-soft{0%,100%{transform:translateY(0) rotate(var(--tilt,0deg))}50%{transform:translateY(-7px) rotate(var(--tilt,0deg))}}
+.marquee-track{display:flex;width:max-content;animation:marquee-left 30s linear infinite;will-change:transform}
+.marquee-track.reverse{animation-name:marquee-right}
+.marquee-track.fast{animation-duration:22s}
+.spin-slow{animation:spin-slow 18s linear infinite}
+.spin-slower{animation:spin-slow 46s linear infinite}
+.float-soft{animation:float-soft 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track,.spin-slow,.spin-slower,.float-soft{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .lift{transition:none}.lift:hover{transform:none}
+}
+/* Top bar */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);
+  border-bottom:2px solid var(--pink-light);backdrop-filter:blur(8px)}
+.topbar-in{max-width:77.5rem;margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.75rem;padding:.75rem 1rem}
+.logo{font-family:var(--font-display);font-weight:800;font-size:1.25rem;text-decoration:none;
+  display:flex;align-items:baseline;gap:.25rem}
+.logo .heart{color:var(--pink);font-size:1rem}
+.topnav{display:none;gap:.15rem;font-size:.9rem;font-weight:600;white-space:nowrap}
+.topnav a{text-decoration:none;border-radius:999px;padding:.5rem .65rem}
+.topnav a:hover{background:var(--pink-soft);color:var(--pink)}
+@media(min-width:1024px){.topnav{display:flex}}
+.top-cta{display:inline-flex;align-items:center;gap:.35rem;border:2px solid var(--ink);background:var(--ink);
+  color:#fff;border-radius:999px;padding:.55rem 1.1rem;font-size:.9rem;font-weight:700;text-decoration:none;min-height:2.5rem}
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:0;
+  background:linear-gradient(160deg,var(--pink-soft) 0%,var(--white) 55%)}
+.hero-giant{position:absolute;top:.5rem;right:-.75rem;font-family:var(--font-display);font-weight:800;
+  font-size:24vw;line-height:1;white-space:nowrap;color:transparent;
+  -webkit-text-stroke:2px var(--pink-light);opacity:.85;pointer-events:none;user-select:none}
+@media(min-width:1024px){.hero-giant{font-size:13rem}}
+.hero-grid{position:relative;display:grid;gap:2.5rem;padding-top:2.5rem;padding-bottom:3.5rem}
+@media(min-width:768px){.hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:3rem}}
+.hero-kicker{display:inline-flex;align-items:center;gap:.5rem;background:var(--ink);color:#fff;
+  border-radius:999px;padding:.55rem 1.1rem;font-size:.9rem;font-weight:600;margin:0}
+.hero-kicker .heart{color:var(--pink-light)}
+.hero h1{font-family:var(--font-display);font-weight:800;letter-spacing:-.02em;
+  font-size:13vw;line-height:.98;margin:1.25rem 0 0}
+@media(min-width:640px){.hero h1{font-size:3.75rem}}
+@media(min-width:1024px){.hero h1{font-size:5.2rem}}
+.hero h1 .line{display:block}
+.hero h1 .accent{font-family:var(--font-script);font-style:italic;font-weight:700;color:var(--pink)}
+.hero h1 .outline{color:var(--pink)}
+.hero-sub{margin:1.25rem 0 0;max-width:32rem;font-size:1.15rem;line-height:1.55}
+.hero-ctas{margin-top:1.75rem;display:flex;flex-wrap:wrap;gap:1rem}
+.niches{margin:2rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.5rem}
+.niches li{display:flex;align-items:center;gap:.5rem;border:2px solid var(--ink);background:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600}
+.niches li:first-child{background:var(--pink);border-color:var(--pink);color:#fff}
+.hero-photo-wrap{position:relative;margin:0 auto;width:100%;max-width:28rem}
+@media(min-width:768px){.hero-photo-wrap{max-width:32rem}}
+.hero-photo{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--pink-soft);
+  border:2px solid var(--ink);border-radius:999px 999px 22px 22px;
+  box-shadow:10px 10px 0 var(--pink)}
+.hero-photo img,.fill-img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-star{position:absolute;top:2.5rem;right:-.25rem;font-size:2rem;color:var(--pink-light);
+  -webkit-text-stroke:1.5px var(--ink);--tilt:12deg;z-index:2}
+.hero-badge{position:absolute;bottom:2rem;left:-.75rem;z-index:3;width:7rem;height:7rem}
+@media(min-width:640px){.hero-badge{left:-2.25rem;width:9rem;height:9rem}}
+.hero-badge svg{width:100%;height:100%}
+.hero-badge .heart{position:absolute;inset:0;margin:auto;width:1.75rem;height:1.75rem;
+  display:flex;align-items:center;justify-content:center;color:var(--pink);font-size:1.6rem}
+.hero-note{position:absolute;bottom:7rem;left:-11rem;z-index:3;max-width:10rem;transform:rotate(-3deg);
+  text-align:right;display:none}
+@media(min-width:1024px){.hero-note{display:block}}
+.hero-note p{font-family:var(--font-hand);font-size:1.5rem;line-height:1.15;margin:0}
+.polaroid{position:absolute;right:0;bottom:-2rem;width:8rem;transform:rotate(6deg);z-index:3;
+  background:#fff;border:2px solid var(--ink);border-radius:.5rem;padding:.4rem .4rem .5rem;
+  box-shadow:5px 5px 0 var(--ink)}
+@media(min-width:640px){.polaroid{right:-1.5rem;width:10rem}}
+.polaroid .ph{aspect-ratio:1;overflow:hidden;border-radius:.35rem}
+.polaroid figcaption{margin-top:.3rem;text-align:center;font-family:var(--font-hand);
+  font-size:1.1rem;line-height:1;color:var(--pink)}
+.metrics{position:relative;padding-bottom:3.5rem}
+.metrics ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:36rem}
+.metric{padding:1rem 1.25rem}
+.metric .value{font-family:var(--font-display);font-weight:800;font-size:1.7rem;color:var(--pink);margin:0}
+.metric .label{margin:.25rem 0 0;font-size:.9rem;font-weight:500;color:var(--muted)}
+/* Ticker */
+.ticker{overflow:hidden;padding:.75rem 0}
+.ticker-band{margin-left:-1%;width:102%;transform:rotate(-1.2deg);overflow:hidden;background:var(--ink);color:#fff;padding:.85rem 0}
+.ticker-row{display:flex;flex-shrink:0}
+.ticker-item{display:flex;align-items:center;gap:1.5rem;padding-right:1.5rem;
+  font-family:var(--font-display);font-weight:800;font-size:1.25rem;white-space:nowrap}
+.ticker-item .heart{color:var(--pink);font-size:.95rem}
+/* Brands */
+.brands{background:var(--pink-soft)}
+.brand-rows{margin-top:2.5rem;display:flex;flex-direction:column;gap:18px;overflow:hidden;padding:.4rem 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.brand-track{gap:18px;padding-right:18px}
+.brand-half{display:flex;flex-shrink:0;gap:18px}
+.brand{width:6rem;flex-shrink:0;text-align:center;margin:0}
+@media(min-width:640px){.brand{width:118px}}
+.brand .ball{display:block;width:6rem;height:6rem;overflow:hidden;border-radius:50%;
+  border:3px solid var(--pink-light);background:#fff}
+@media(min-width:640px){.brand .ball{width:118px;height:118px}}
+.brand .ball img{width:100%;height:100%;object-fit:cover;padding:0;display:block}
+.brand figcaption{margin-top:.5rem;font-size:.75rem;line-height:1.25;font-weight:600}
+.brand .ball.total{display:flex;align-items:center;justify-content:center;padding:0 .5rem;
+  background:var(--pink);border-color:var(--pink);color:#fff;
+  font-family:var(--font-display);font-weight:700;font-size:.95rem;text-align:center}
+.brands-note{margin-top:2rem;max-width:36rem;font-weight:600}
+/* About */
+.about{overflow:hidden}
+.about-grid{display:grid;align-items:center;gap:3rem}
+@media(min-width:768px){.about-grid{grid-template-columns:1fr 1fr}}
+.about-photos{position:relative}
+.about-main{aspect-ratio:4/5;overflow:hidden;border-radius:22px;border:2px solid var(--ink);
+  background:#fff;box-shadow:-10px 10px 0 var(--pink-light)}
+.about-circle{position:absolute;right:0;bottom:-2rem;width:40%;aspect-ratio:1;z-index:2}
+@media(min-width:640px){.about-circle{right:-1.5rem}}
+.about-circle .in{width:100%;height:100%;overflow:hidden;border-radius:50%;border:2px solid var(--ink);
+  background:#fff;box-shadow:6px 6px 0 var(--ink)}
+.fact-float{position:absolute;z-index:2;border:2px solid var(--ink);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;font-weight:600;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
+.about p.body{margin:1rem 0 0;line-height:1.65;font-weight:500;color:rgba(17,17,17,.9)}
+.facts{margin:1.5rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.5rem}
+.facts li{display:flex;align-items:center;gap:.4rem;border:2px solid var(--ink);background:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;box-shadow:3px 3px 0 var(--ink)}
+.facts .heart{color:var(--pink)}
+.more-link{margin-top:1.75rem;display:inline-flex;align-items:center;gap:.35rem;font-weight:600;
+  text-decoration:underline;text-underline-offset:4px;min-height:2.25rem}
+/* Dark sections */
+.dark{background:var(--ink);color:#fff}
+.dark .kicker-script{color:var(--pink-light)}
+/* Featured */
+.featured{position:relative;overflow:hidden}
+.featured-grid{display:grid;align-items:center;gap:2rem}
+@media(min-width:768px){.featured-grid{grid-template-columns:1fr auto;gap:3rem}}
+.featured .body{margin:.75rem 0 0;max-width:28rem;line-height:1.65;color:rgba(255,255,255,.85);white-space:pre-line}
+.featured .vtitle{margin:1.25rem 0 0;font-family:var(--font-hand);font-size:1.9rem;color:var(--pink)}
+.featured-video-wrap{position:relative;margin:0 auto;width:100%;max-width:340px}
+@media(min-width:768px){.featured-video-wrap{margin:0}}
+.featured-ring{position:absolute;top:-2rem;right:-1rem;width:10rem;aspect-ratio:1;border-radius:50%;
+  border:2px dashed rgba(255,255,255,.3)}
+.featured-star{position:absolute;top:-1.25rem;left:.5rem;z-index:3;font-size:1.8rem;color:var(--pink);--tilt:-12deg}
+.video-frame{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:22px;
+  border:2px solid var(--pink);background:#000;box-shadow:10px 10px 0 var(--pink)}
+.badge-destaque{position:absolute;top:.75rem;left:.75rem;z-index:4;background:var(--pink);color:#fff;
+  border-radius:999px;padding:.3rem .8rem;font-size:11px;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;box-shadow:0 0 0 2px var(--ink)}
+/* Video cards */
+.video-slot{position:relative;height:100%}
+.play-btn{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:var(--pink-soft)}
+.play-btn img.poster{width:100%;height:100%;object-fit:cover;display:block}
+.play-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.6rem;background:rgba(17,17,17,.25);padding:1rem}
+.play-circle{display:flex;align-items:center;justify-content:center;width:4rem;height:4rem;border-radius:50%;
+  background:var(--pink);color:#fff;font-size:1.5rem;box-shadow:4px 4px 0 #141414;padding-left:.25rem}
+.play-msg{background:rgba(17,17,17,.82);color:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.78rem;font-weight:700;text-align:center}
+.spinner{width:2.5rem;height:2.5rem;border-radius:50%;border:4px solid rgba(255,255,255,.45);
+  border-top-color:#fff;animation:spin-slow .8s linear infinite}
+.progress{height:.5rem;width:75%;overflow:hidden;border-radius:999px;background:rgba(255,255,255,.4)}
+.progress i{display:block;height:100%;background:#fff;transition:width .3s ease}
+video.player{width:100%;height:100%;object-fit:cover;background:#000;display:block}
+/* Work */
+.tabs{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;
+  padding:.65rem 1.35rem;font-size:.9rem;font-weight:700}
+.tab[aria-selected="true"]{background:var(--pink);border-color:var(--pink)}
+.work-cat{margin:2.5rem 0 0;text-align:center;font-family:var(--font-script);font-style:italic;
+  color:var(--pink);font-size:clamp(2.2rem,6vw,3.2rem)}
+.work-divider{margin-top:1rem;display:flex;align-items:center;gap:1rem}
+.work-divider .line{height:1px;flex:1;background:rgba(255,255,255,.25)}
+.work-divider .pill{background:var(--pink);color:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.75rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase}
+.video-grid{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.video-grid{gap:1.5rem}}
+@media(min-width:1024px){.video-grid{grid-template-columns:repeat(4,1fr)}}
+.video-card{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:18px;
+  border:2px solid rgba(255,255,255,.2);background:#1a1a1a}
+.video-cat{position:absolute;bottom:.75rem;left:.75rem;z-index:4;pointer-events:none;background:var(--pink);
+  color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:11px;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase}
+.video-name{margin:.75rem 0 0;text-align:center;font-weight:600}
+.center{margin-top:2.5rem;text-align:center}
+.btn-ghost-light{border:2px solid #fff;background:transparent;color:#fff;border-radius:999px;
+  padding:.8rem 2rem;font-weight:700}
+/* Essence / gallery */
+.pillars{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.pillars{grid-template-columns:repeat(3,1fr)}}
+.pillar{display:flex;align-items:center;gap:.75rem;padding:1rem 1.25rem;font-weight:700}
+.pillar .heart{color:var(--pink)}
+.lead{margin:1rem 0 0;max-width:42rem;font-size:1.1rem;line-height:1.65;color:rgba(17,17,17,.85)}
+.gallery-grid{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.gallery-grid{gap:1.5rem}.gallery-grid li:nth-child(even){transform:translateY(1.5rem)}}
+@media(min-width:1024px){.gallery-grid{grid-template-columns:repeat(4,1fr)}}
+.gallery-grid .ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:18px;border:2px solid var(--ink)}
+.gallery-grid figcaption{margin:.75rem 0 0;text-align:center;font-family:var(--font-hand);
+  font-size:1.4rem;color:var(--pink)}
+.center-title{text-align:center}
+/* Formats / steps */
+.soft{background:var(--pink-soft)}
+.format-grid{margin-top:2.5rem;display:grid;gap:1.5rem}
+@media(min-width:640px){.format-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.format-grid{grid-template-columns:repeat(4,1fr)}}
+.format-card{position:relative;height:100%;padding:2.25rem 1.5rem 1.5rem}
+.format-card .n{position:absolute;top:-1rem;left:1.25rem;background:var(--pink-light);
+  border:2px solid var(--ink);border-radius:999px;padding:.1rem .8rem;
+  font-family:var(--font-display);font-weight:700}
+.format-card h3{margin:0 0 .9rem;font-family:var(--font-display);font-size:1.15rem}
+.included{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.included li{display:flex;align-items:flex-start;gap:.65rem;font-size:.9rem;font-weight:500}
+.included .check{margin-top:.1rem;flex-shrink:0;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.7rem}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.chips li{border:2px solid rgba(17,17,17,.2);background:var(--pink-soft);border-radius:999px;
+  padding:.3rem .8rem;font-size:.78rem;font-weight:600}
+.deadline{border:2px solid var(--ink);background:#fff;border-radius:1rem;padding:.8rem 1rem;margin-bottom:.75rem}
+.deadline .d-label{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+.deadline .d-value{font-family:var(--font-display);font-weight:800;font-size:1.5rem;margin:.15rem 0 0}
+.format-card p.body{margin:0;font-size:.9rem;line-height:1.65;font-weight:500;color:rgba(17,17,17,.85)}
+.steps{list-style:none;margin:3rem 0 0;padding:0;display:grid;gap:1.5rem}
+@media(min-width:768px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;height:100%;border-radius:22px;background:var(--ink);color:#fff;padding:2.5rem 1.5rem 1.5rem}
+.step .n{position:absolute;top:-1.25rem;left:1.25rem;width:2.75rem;height:2.75rem;border-radius:50%;
+  border:2px solid var(--ink);background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:800;font-size:1.25rem}
+.step h3{margin:0;font-family:var(--font-display);font-size:1.5rem}
+.step p{margin:.6rem 0 0;line-height:1.65;color:rgba(255,255,255,.85)}
+/* Prices */
+.price-grid{list-style:none;margin:3rem 0 0;padding:0;display:grid;gap:1.5rem;align-items:stretch}
+@media(min-width:768px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+.price-card{position:relative;display:flex;flex-direction:column;height:100%;padding:1.5rem;
+  border:2px solid var(--ink);border-radius:20px;background:#fff;box-shadow:5px 5px 0 var(--pink-light)}
+.price-card.hot{background:var(--pink);color:#fff;box-shadow:8px 8px 0 var(--ink)}
+@media(min-width:768px){.price-card.hot{transform:translateY(-.75rem)}}
+.hot-badge{position:absolute;top:-1rem;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;
+  border-radius:999px;padding:.3rem 1rem;font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;white-space:nowrap}
+.price-card h3{margin:0;font-family:var(--font-display);font-size:1.5rem;text-transform:uppercase}
+.price-card .desc{margin:.3rem 0 0;font-size:.9rem;color:var(--muted)}
+.price-card.hot .desc{color:rgba(255,255,255,.88)}
+.price-card .amount{margin:1.25rem 0 0;font-family:var(--font-display);font-weight:800;
+  font-size:3rem;color:var(--pink)}
+.price-card.hot .amount{color:#fff}
+.price-card .choose{margin-top:1.5rem;text-align:center;border:2px solid var(--ink);border-radius:999px;
+  padding:.65rem 1.25rem;font-weight:600;text-decoration:none;background:var(--pink-soft);color:var(--ink);
+  box-shadow:3px 3px 0 var(--ink);min-height:2.75rem;display:flex;align-items:center;justify-content:center}
+.price-card.hot .choose{background:#fff}
+/* Builder — approved layout, portfolio colors */
+.builder{margin-top:3.5rem;scroll-margin-top:6rem;border:2px solid var(--ink);border-radius:20px;
+  background:#fff;box-shadow:6px 6px 0 var(--ink);padding:1.5rem;
+  font-family:"Poppins",system-ui,sans-serif;color:var(--ink)}
+@media(min-width:640px){.builder{padding:2rem}}
+.builder h3{margin:0;font-family:"Anton","Arial Narrow",sans-serif;font-weight:400;
+  font-size:1.9rem;text-transform:uppercase;letter-spacing:.01em}
+.builder h3 .accent{color:var(--pink)}
+.builder .sub{margin:.3rem 0 0;color:var(--muted)}
+.builder-grid{margin-top:1.5rem;display:grid;gap:2rem}
+@media(min-width:1024px){.builder-grid{grid-template-columns:1fr 340px}}
+.step-label{margin:0;font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--pink);text-transform:uppercase}
+.step-label.mt{margin-top:1.75rem}
+.base-options{margin-top:.75rem;display:grid;gap:.5rem}
+@media(min-width:640px){.base-options{grid-template-columns:repeat(3,1fr)}}
+.base-option{border:2px solid var(--ink);border-radius:1rem;background:#fff;color:var(--ink);
+  padding:.8rem 1rem;text-align:left}
+.base-option[aria-checked="true"]{background:var(--pink);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.base-option .b-name{display:block;font-family:"Anton","Arial Narrow",sans-serif;text-transform:uppercase;font-size:1.05rem}
+.base-option .b-desc{display:block;font-size:.78rem;opacity:.85;margin-top:.15rem}
+.base-option .b-price{display:block;font-family:"Anton","Arial Narrow",sans-serif;font-size:1.35rem;margin-top:.35rem}
+.extras{list-style:none;margin:0;padding:0}
+.extras li{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.8rem 0;
+  border-bottom:1px solid rgba(17,17,17,.14)}
+.extras .e-name{font-weight:600;margin:0}
+.extras .e-desc{margin:.15rem 0 0;font-size:.85rem;color:rgba(17,17,17,.6)}
+.qty{display:flex;flex-shrink:0;align-items:center;gap:.55rem}
+.qty button{width:2.25rem;height:2.25rem;border-radius:50%;border:2px solid var(--ink);
+  background:#fff;font-size:1.1rem;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0}
+.qty button.plus{background:var(--pink);color:#fff}
+.qty button:disabled{opacity:.4;cursor:default}
+.qty .n{min-width:1.2rem;text-align:center;font-weight:700}
+.rights{margin:1.25rem 0 0;font-size:.9rem;color:var(--muted)}
+.order{height:fit-content;border:2px solid var(--ink);border-radius:20px;background:var(--pink-soft);padding:1.25rem}
+@media(min-width:1024px){.order{position:sticky;top:6rem}}
+.order h4{margin:0;font-family:"Anton","Arial Narrow",sans-serif;font-weight:400;
+  font-size:1.5rem;letter-spacing:.04em;text-transform:uppercase}
+.order .empty{margin:.75rem 0 0;font-size:.9rem;color:var(--muted)}
+.order ul{list-style:none;margin:.75rem 0 0;padding:0;display:grid;gap:.6rem}
+.order li{display:flex;justify-content:space-between;gap:.75rem}
+.order li .d{display:block;font-size:.8rem;color:var(--muted)}
+.order .total{margin-top:1rem;padding-top:1rem;border-top:2px solid var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.order .total .t-label{font-family:"Anton","Arial Narrow",sans-serif;font-size:1.25rem;text-transform:uppercase}
+.order .total .t-value{font-family:"Anton","Arial Narrow",sans-serif;font-size:1.9rem;color:var(--pink)}
+.order .close-wa{margin-top:1rem;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink);
+  border-radius:999px;background:var(--pink);color:#fff;padding:.85rem 1.5rem;font-weight:600;
+  text-decoration:none;box-shadow:4px 4px 0 var(--ink);min-height:3rem}
+/* Brand feedbacks */
+.feedbacks{background:linear-gradient(160deg,var(--pink-soft),var(--white) 62%);overflow:hidden}
+.feedbacks .lead{max-width:38rem}
+.feedback-grid{list-style:none;margin:3rem 0 0;padding:0;display:grid;gap:1.5rem}
+@media(min-width:768px){.feedback-grid{grid-template-columns:repeat(3,1fr)}}
+.feedback-card{position:relative;height:100%;padding:2.4rem 1.6rem 1.6rem;background:var(--white)}
+@media(min-width:768px){
+  .feedback-grid li:nth-child(3n+1) .feedback-card{transform:rotate(-1.2deg)}
+  .feedback-grid li:nth-child(3n+2) .feedback-card{transform:translateY(1.25rem)}
+  .feedback-grid li:nth-child(3n) .feedback-card{transform:rotate(1.2deg)}
+}
+.feedback-card.placeholder{border-style:dashed;background:rgba(255,255,255,.72);box-shadow:5px 5px 0 var(--pink-light)}
+.feedback-quote{position:absolute;top:-1.35rem;left:1.35rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:2px solid var(--ink);background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-script);font-size:2rem;line-height:1;box-shadow:3px 3px 0 var(--ink)}
+.feedback-status{display:inline-block;border:2px solid var(--ink);border-radius:999px;background:var(--pink-light);
+  padding:.25rem .75rem;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.feedback-text{margin:1.1rem 0 0;font-size:1.02rem;line-height:1.7;font-weight:500;color:rgba(17,17,17,.88)}
+.feedback-card.placeholder .feedback-text{color:var(--muted)}
+.feedback-brand{display:flex;align-items:center;gap:.85rem;margin-top:1.5rem;padding-top:1.15rem;
+  border-top:2px solid var(--pink-light)}
+.feedback-avatar{flex:0 0 auto;width:3.25rem;height:3.25rem;border-radius:50%;border:2px solid var(--ink);
+  background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:800;font-size:1.25rem;box-shadow:3px 3px 0 var(--ink)}
+.feedback-card.placeholder .feedback-avatar{background:var(--pink-light);color:var(--pink)}
+.feedback-brand-name{margin:0;font-family:var(--font-display);font-weight:800;font-size:1.05rem}
+.feedback-brand-role{margin:.15rem 0 0;font-size:.86rem;color:var(--muted);font-weight:600}
+.feedback-note{margin:3rem 0 0;text-align:center;font-family:var(--font-hand);font-size:1.45rem;color:var(--pink)}
+/* Final + footer */
+.final{background:var(--pink);color:#fff;text-align:center}
+.final .script{color:#fff}
+.final h2{font-family:var(--font-display);font-weight:800;text-transform:uppercase;
+  font-size:clamp(2.8rem,8vw,4.5rem);line-height:1.02;margin:.75rem 0 0}
+.final h2 .accent{font-family:var(--font-script);font-style:italic;text-transform:none;color:var(--ink)}
+.final .body{margin:1rem auto 0;max-width:36rem;color:rgba(255,255,255,.92);line-height:1.65}
+.final-ctas{margin-top:2rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+.btn-outline-white{border-color:#fff;color:#fff;background:transparent}
+footer{background:var(--ink);color:#fff}
+.footer-in{display:flex;flex-direction:column;gap:1.5rem;padding-top:2.5rem;padding-bottom:3rem}
+@media(min-width:640px){.footer-in{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.footer-logo{font-family:var(--font-display);font-weight:800;font-size:1.9rem;margin:0}
+.footer-logo .heart{color:var(--pink-light);font-size:1.1rem}
+.footer-tag{margin:.5rem 0 0;font-size:.9rem;color:rgba(255,255,255,.75)}
+.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem;font-size:.9rem;font-weight:500}
+.footer-links a{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;min-height:2.25rem;padding:.2rem 0}
+.footer-links a:hover{color:var(--pink-light)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>
+  <main style="max-width:44rem;margin:0 auto;padding:2rem 1rem;font-family:system-ui,sans-serif">
+    <h1>Marilay Rodrigues — Influencer &amp; UGC Creator</h1>
+    <p>Conteúdo de beleza, moda, cabelo e lifestyle que parece real porque realmente é.
+    100,1 mil visualizações · 91.785 interações · 92,2% do público são mulheres · +300 marcas atendidas.</p>
+    <p>Pacote Instagram R$ 400 · Pacote 3 vídeos R$ 570 · Pacote mensal R$ 1.500</p>
+    <p>WhatsApp (11) 91356-6812 · contato.marilay@gmail.com · Instagram @Mariilay.g · TikTok @Marilay.g</p>
+  </main>
+</noscript>
+<script>
+"use strict";
+var SNAPSHOT = {"content":{"about":{"facts":["27 anos","São Paulo Capital","Formada em Marketing","Influencer & UGC Creator"],"heading":"Marilay Rodrigues","paragraphs":["Oiie, me chamo Marilay Rodrigues, sou de São Paulo, formada em Marketing e apaixonada por transformar produto bom em dica que a amiga salva, compartilha e compra.","Meu conteúdo é vida real: rotina, autocuidado, cabelo, maquiagem, looks e aqueles achadinhos que fazem diferença. Estudo cada marca antes de criar pra gerar desejo e venda, não só engajamento.","Já são mais de 300 marcas atendidas, entre publis, UGC e TikTok Shop, sempre com roteiro pensado, contrato e entrega organizada."],"photo2BlobKey":"media/image-1797101768297-t68bat4d.png","photo2Position":{"x":50.15869140625,"y":64.84375,"zoom":1},"photoBlobKey":"media/image-1797101148465-1tlakg2j.png","photoPosition":{"x":50,"y":50,"zoom":1},"scriptTitle":"essa sou eu"},"boostFormats":["Fotos de produtos","Unboxing","Vídeos criativos","Provador","Skincare","Vlog","Viagem","Lifestyle","Review de produto","Serviços locais","Se arrume comigo"],"brands":[{"id":"brand-aura-beauty","logoAsset":"aura-beauty","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Aura Beauty"},{"id":"brand-giverny","logoAsset":"giverny","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Giverny"},{"id":"brand-loccitane-au-bresil","logoAsset":"loccitane-au-bresil","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"L'Occitane au Brésil"},{"id":"brand-skelt","logoAsset":"skelt","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Skelt"},{"id":"brand-o-boticario","logoAsset":"o-boticario","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"O Boticário"},{"id":"brand-brae","logoAsset":"brae","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Braé"},{"id":"brand-rosa-selvagem","logoAsset":"rosa-selvagem","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Rosa Selvagem"},{"id":"brand-garnier","logoAsset":"garnier","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Garnier"},{"id":"brand-kerasys","logoAsset":"kerasys","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Kerasys"},{"id":"brand-loreal-elseve","logoAsset":"loreal-elseve","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"L'Oréal Elseve"},{"id":"brand-camaleao","logoAsset":"camaleao","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Kamaleão Color"},{"id":"brand-niely-gold","logoAsset":"niely-gold","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Niely Gold"},{"id":"brand-pantene","logoAsset":"pantene","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Pantene"},{"id":"brand-matrix","logoAsset":"matrix","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Matrix"},{"id":"brand-sillage","logoAsset":"sillage","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Sillage"},{"id":"brand-posthaus","logoAsset":"posthaus","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Posthaus"},{"id":"brand-chlorophylls","logoAsset":"chlorophylls","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Chlorophylls"},{"id":"brand-ana-glow","logoAsset":"ana-glow","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Ana Glow"},{"id":"brand-amend","logoAsset":"amend","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Amend"},{"id":"brand-peach-up","logoAsset":"peach-up","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Peach Up"},{"id":"brand-iamo","logoAsset":"iamo","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Iamo"},{"id":"brand-nouf","logoAsset":"nouf","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Nouf"},{"id":"brand-dalla-makeup","logoAsset":"dalla-makeup","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Dalla Makeup"},{"id":"brand-gooli","logoAsset":"gooli","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Gooli"},{"id":"brand-coala","logoAsset":"coala","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Coala"},{"id":"brand-pozze","logoAsset":"pozze","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Pozze"},{"id":"brand-agua-e-luz","logoAsset":"agua-e-luz","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Água e Luz"},{"id":"brand-kaisan","logoAsset":"kaisan","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Kaisan"},{"id":"brand-saint-germain","logoAsset":"saint-germain","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Saint Germain"},{"id":"brand-giovanna-baby","logoAsset":"giovanna-baby","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Giovanna Baby"},{"id":"brand-vhita","logoAsset":"vhita","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Vhita"},{"id":"brand-kisabor","logoAsset":"kisabor","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"KiSabor"},{"id":"brand-azi","logoAsset":"azi","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Azi"},{"id":"brand-elisafer","logoAsset":"elisafer","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Elisafer"},{"id":"brand-skin-tone","logoAsset":"skin-tone","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Skin Tone Cosméticos"},{"id":"brand-oticas-prevent","logoAsset":"oticas-prevent","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Óticas Prevent"},{"id":"brand-hidrabell","logoAsset":"hidrabell","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Hidrabell Cosméticos"},{"id":"brand-sace-lady","logoAsset":"sace-lady","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Sace Lady"},{"id":"brand-fina-fit","logoAsset":"fina-fit","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Fina Fit"},{"id":"brand-todyjoana","logoAsset":"todyjoana","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"TodyJoana"},{"id":"brand-vixes","logoAsset":"vixes","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Vixes"},{"id":"brand-probelle","logoAsset":"probelle","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Probelle"},{"id":"brand-dompel","logoAsset":"dompel","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Dompel"},{"id":"brand-richee","logoAsset":"richee","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Richée"},{"id":"brand-maxiline","logoAsset":"maxiline","logoBlobKey":"","logoFit":"cover","logoPosition":{"x":50,"y":50,"zoom":1},"name":"Maxiline"}],"brandsNote":"Mais de 300 marcas atendidas em beleza, moda, cabelo e lifestyle.","brandsTitle":"Marcas que já confiaram em mim","categories":[{"id":"maquiagem","name":"Maquiagem","videos":[{"blobKey":"","chunkKeys":[],"id":"maq-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797103038322-y44neuan.png","sizeBytes":17435795,"source":"upload","title":"Protetor solar com cor","url":""},{"blobKey":"","chunkKeys":[],"id":"maq-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797350472530-r2vmxguy.jpeg","sizeBytes":665161465,"source":"upload","title":"Blindagem","url":""},{"blobKey":"","chunkKeys":[],"id":"maq-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797350515818-p1nyxzru.png","sizeBytes":36120651,"source":"upload","title":"Make com uma marca","url":""},{"blobKey":"","chunkKeys":[],"id":"maq-4","mimeType":"video/mp4","posterBlobKey":"media/image-1797350589166-m7tcvp0p.jpeg","sizeBytes":595460712,"source":"upload","title":"Um produto uma make","url":""},{"blobKey":"","chunkKeys":[],"id":"maq-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797350714418-udyfnkt6.jpeg","sizeBytes":174365747,"source":"upload","title":"Make com uma marca","url":""},{"blobKey":"","chunkKeys":[],"id":"maq-6","mimeType":"video/mp4","posterBlobKey":"media/image-1797350660947-bqaq4rg8.jpeg","sizeBytes":386786694,"source":"upload","title":"Brow Lamination","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxkt2h93-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797350692588-o03pf50o.png","sizeBytes":560116516,"source":"upload","title":"Base\n","url":""}]},{"id":"cabelo","name":"Cabelo","videos":[{"blobKey":"","chunkKeys":[],"id":"cab-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797351421988-yntogw1o.png","sizeBytes":21709296,"source":"upload","title":"Leave-in","url":""},{"blobKey":"","chunkKeys":[],"id":"cab-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797350840959-85iokf7z.jpeg","sizeBytes":240574947,"source":"upload","title":"Linha completa Hello Kitty","url":""},{"blobKey":"","chunkKeys":[],"id":"cab-3","mimeType":"video/mp4","posterBlobKey":"media/cab-3-poster-frame.jpg","sizeBytes":28630045,"source":"upload","title":"Finalizadores","url":""},{"blobKey":"","chunkKeys":[],"id":"cab-4","mimeType":"video/mp4","posterBlobKey":"media/cab-4-poster-brae.jpg","sizeBytes":34386193,"source":"upload","title":"Linha completa Braé","url":""},{"blobKey":"","chunkKeys":[],"id":"cab-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797104192357-2zhm57x0.jpeg","sizeBytes":32995420,"source":"upload","title":"Finalizador","url":""},{"blobKey":"","chunkKeys":[],"id":"cab-6","mimeType":"video/mp4","posterBlobKey":"media/image-1797104232063-bwno3avp.jpeg","sizeBytes":53075109,"source":"upload","title":"Linha completa L'Oreal","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxktgw81-4","mimeType":"video/mp4","posterBlobKey":"media/vid-mxktgw81-4-poster-kerasys.jpg","sizeBytes":42524149,"source":"upload","title":"Linha completa Kerasys","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxkthir1-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797104287599-6k5c4uxf.jpeg","sizeBytes":20965480,"source":"upload","title":"Linha completa Pantene","url":""}]},{"id":"skincare","name":"Skincare & Autocuidado","videos":[{"blobKey":"","chunkKeys":[],"id":"ski-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797351859185-2f4kq6yp.jpeg","sizeBytes":621703006,"source":"upload","title":"Protetor solar em bastão","url":""},{"blobKey":"","chunkKeys":[],"id":"ski-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797351919185-vbznu55t.jpeg","sizeBytes":496927789,"source":"upload","title":"Creme facial","url":""},{"blobKey":"","chunkKeys":[],"id":"ski-3","mimeType":"video/mp4","posterBlobKey":"media/ski-3-poster-frame.jpg","sizeBytes":118505177,"source":"upload","title":"Creme facial","url":""},{"blobKey":"","chunkKeys":[],"id":"ski-4","mimeType":"video/mp4","posterBlobKey":"media/image-1797352136546-ro5wmra5.jpeg","sizeBytes":20431968,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"ski-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797104816289-kh3vn9f7.jpeg","sizeBytes":24239485,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"ski-6","mimeType":"video/mp4","posterBlobKey":"media/ski-6-poster-frame.jpg","sizeBytes":23559948,"source":"upload","title":"","url":""}]},{"id":"moda","name":"Moda & Outfits","videos":[{"blobKey":"","chunkKeys":[],"id":"mod-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797350150264-cplt7vaf.jpeg","sizeBytes":13684686,"source":"upload","title":"Roupa Fitness","url":""},{"blobKey":"","chunkKeys":[],"id":"mod-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797105042660-8rlraveu.jpeg","sizeBytes":18074873,"source":"upload","title":"Roupa Fitness","url":""},{"blobKey":"","chunkKeys":[],"id":"mod-4","mimeType":"video/mp4","posterBlobKey":"media/image-1797105090059-le43jkqe.jpeg","sizeBytes":51967813,"source":"upload","title":"Jaquetas Jeans","url":""},{"blobKey":"","chunkKeys":[],"id":"mod-6","mimeType":"video/mp4","posterBlobKey":"media/image-1797105127476-iuspku8l.jpeg","sizeBytes":9517317,"source":"upload","title":"Vestidos","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxovj09k-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797350345854-cc0enqsq.jpeg","sizeBytes":28799589,"source":"upload","title":"Roupa Fitness","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxovj12c-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797349972703-qw5vkx1l.jpeg","sizeBytes":29552832,"source":"upload","title":"Roupa Fitness","url":""}]},{"id":"fragrancias","name":"Fragrâncias","videos":[{"blobKey":"","chunkKeys":[],"id":"fra-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797352302913-4vqemzh1.png","sizeBytes":36378552,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"fra-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797352318152-xnyo2f3c.png","sizeBytes":61885598,"source":"upload","title":"Fragrâncias de cabelo","url":""},{"blobKey":"","chunkKeys":[],"id":"fra-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797352336457-d6pzmd24.png","sizeBytes":48367904,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"fra-4","mimeType":"video/mp4","posterBlobKey":"media/image-1797105457629-8lcs6cmc.jpeg","sizeBytes":40056437,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"fra-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797352423545-zl9r2moz.jpeg","sizeBytes":26909893,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxkuc9xl-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797352450640-pf4frtg0.jpeg","sizeBytes":35951352,"source":"upload","title":"","url":""}]},{"id":"tiktok-shop","name":"TikTok Shop","videos":[{"blobKey":"","chunkKeys":[],"id":"tts-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797105750570-xbu30xm8.jpeg","sizeBytes":20619836,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"tts-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797105762202-07vkt361.jpeg","sizeBytes":38436996,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"tts-4","mimeType":"video/mp4","posterBlobKey":"media/image-1797105907443-wh58gj8e.jpeg","sizeBytes":26281792,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"tts-5","mimeType":"video/mp4","posterBlobKey":"media/image-1797105955653-5o7vswo4.jpeg","sizeBytes":17498075,"source":"upload","title":"","url":""}]},{"id":"unboxing","name":"Unboxing","videos":[{"blobKey":"","chunkKeys":[],"id":"unb-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797106026062-l7vmsgvc.jpeg","sizeBytes":24977972,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"unb-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797106075009-4133oamk.jpeg","sizeBytes":7405701,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"vid-mxkuk5hr-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797106122616-tkz7ase1.jpeg","sizeBytes":15070315,"source":"upload","title":"","url":""}]},{"id":"viagens","name":"Viagens","videos":[{"blobKey":"","chunkKeys":[],"id":"via-2","mimeType":"video/mp4","posterBlobKey":"media/image-1797352765849-82m5i2w2.jpeg","sizeBytes":143557523,"source":"upload","title":"","url":""},{"blobKey":"","chunkKeys":[],"id":"via-3","mimeType":"video/mp4","posterBlobKey":"media/image-1797352773465-y8aydll6.jpeg","sizeBytes":45913154,"source":"upload","title":"","url":""}]}],"contacts":{"email":"contato.marilay@gmail.com","instagram":"@Mariilay.g","instagramUrl":"https://www.instagram.com/Mariilay.g","tiktok":"@Marilay.g","tiktokUrl":"https://www.tiktok.com/@Marilay.g","whatsappDigits":"5511913566812","whatsappDisplay":"(11) 91356-6812"},"deadlines":{"photos":"7 dias","videos":"7 a 10 dias"},"essence":{"heading":"Beleza real, do meu jeito","pillars":["Vida real","Beleza","Moda & Outfits","Cabelo","Skincare","Lifestyle"],"scriptTitle":"nossa essência","text":"Meu conteúdo nasce da vida real: sem roteiro forçado, com os produtos que eu uso de verdade e a rotina de uma mulher real em São Paulo. É assim que eu conecto a sua marca a pessoas de verdade."},"featured":{"position":{"x":50,"y":17,"zoom":1},"scriptTitle":"Um close na vida real","text":"Esse é o tipo de conteúdo que meu público ama: começo que prende, produto aparecendo na rotina de verdade e aquela sensação de “preciso disso também”.\n\nQuer ver sua marca assim, na tela de quem compra? É só me chamar.","video":{"blobKey":"","chunkKeys":[],"id":"destaque-1","mimeType":"video/mp4","posterBlobKey":"media/image-1797101388422-rj89ikbz.jpeg","sizeBytes":24061051,"source":"upload","title":"Conteúdo que vende","url":""},"video2":{"blobKey":"","chunkKeys":[],"id":"destaque-2","mimeType":"","posterBlobKey":"","sizeBytes":0,"source":"empty","title":"Vídeo em destaque 2","url":""}},"gallery":[{"blobKey":"media/image-1797101895542-eqyt37sw.jpeg","caption":"","id":"gal-1","position":{"x":75.15869140625,"y":28.75,"zoom":1.15}},{"blobKey":"media/image-1797101921628-gm2psm0a.png","caption":"","id":"gal-2","position":{"x":46.64306640625,"y":79.0625,"zoom":1.3}},{"blobKey":"media/image-1797102119709-qhoh92j1.jpeg","caption":"","id":"gal-3","position":{"x":50,"y":50,"zoom":1}},{"blobKey":"media/image-1797102282257-g81x4me7.jpeg","caption":"","id":"gal-4","position":{"x":50.15869140625,"y":35.9375,"zoom":1}},{"blobKey":"media/image-1797102469459-hhpolnry.jpeg","caption":"","id":"gal-5","position":{"x":48.59619140625,"y":61.875,"zoom":1.06}},{"blobKey":"media/image-1797102503240-9jxxw915.jpeg","caption":"","id":"gal-6","position":{"x":55.23681640625,"y":59.6875,"zoom":1}},{"blobKey":"media/image-1797102513427-stdvq0zb.png","caption":"","id":"gal-7","position":{"x":51.0986328125,"y":35.9375,"zoom":1}},{"blobKey":"media/image-1797102555448-pubw2psn.png","caption":"","id":"gal-8","position":{"x":50,"y":50,"zoom":1}},{"blobKey":"media/image-1797102882177-6v47ey0u.png","caption":"","id":"gal-11","position":{"x":50.54931640625,"y":42.1875,"zoom":1}},{"blobKey":"media/image-1797102916277-ql5wyj9k.jpeg","caption":"","id":"gal-12","position":{"x":47.42431640625,"y":70,"zoom":1}},{"blobKey":"media/image-1797102929395-cqaj8oib.png","caption":"","id":"gal-mxksoiej-1","position":{"x":70.6298828125,"y":73.75,"zoom":1}},{"blobKey":"media/image-1797102941943-3kyyxd6z.png","caption":"","id":"gal-mxksoj3q-2","position":{"x":52.2705078125,"y":52.5,"zoom":1.18}}],"galleryTitle":"Além do Play","hero":{"badgeText":"UGC CREATOR • BELEZA • VIDA REAL • MARILAY • ","kicker":"Marilay Rodrigues · UGC Creator e Influenciadora","niches":["Beleza","Moda","Cabelo","Lifestyle"],"photoBlobKey":"media/image-1797098911338-wgpd016g.png","photoCaption":"um close na vida real","photoPosition":{"x":51.33056640625,"y":31.25,"zoom":1},"polaroidBlobKey":"media/image-1797101227202-p42gwyq1.png","polaroidPosition":{"x":51.72119140625,"y":29.6875,"zoom":1},"scriptLine":"eu, meus produtos favoritos e muitas ideias","subtitle":"Conteúdo de beleza, moda, cabelo e lifestyle que parece real porque realmente é.","titleLines":[{"accent":false,"outline":false,"text":"Beleza"},{"accent":true,"outline":false,"text":"real"},{"accent":false,"outline":true,"text":"sem roteiro?"}]},"included":["Análise das tendências da marca","Desenvolvimento do roteiro","Edição simplificada","Contrato","Arquivos no Drive"],"metrics":[{"label":"visualizações","value":"100,1 mil"},{"label":"interações","value":"91.785"},{"label":"do público são mulheres","value":"92,2%"},{"label":"marcas atendidas","value":"+300"}],"prices":[{"description":"3 Stories","id":"story","kind":"extra","name":"Story","price":170},{"description":"1 Reels no Instagram","id":"reels","kind":"extra","name":"Reels","price":200},{"description":"Reels para anúncio","id":"reels-ads","kind":"extra","name":"Reels ADS","price":280},{"description":"Foto + Reels + Stories","id":"pacote-instagram","kind":"base","name":"Pacote Instagram","price":400},{"description":"Carrossel no feed","id":"carrossel","kind":"extra","name":"Carrossel","price":160},{"description":"1 vídeo avulso","id":"video-unico","kind":"extra","name":"Vídeo único","price":200},{"description":"3 vídeos em collab","id":"pacote-3-videos","kind":"base","name":"Pacote 3 vídeos","price":570},{"description":"Publipost com menção à marca","id":"publipost","kind":"extra","name":"Publipost","price":280},{"description":"TikTok + Reels","id":"videos-curtos","kind":"extra","name":"5 vídeos curtos","price":700},{"description":"4 Reels + 4 TikToks + Stories","id":"pacote-mensal","kind":"base","name":"Pacote mensal","price":1500}],"steps":[{"text":"Entendo a sua marca, analiso as tendências e desenvolvo o roteiro do conteúdo com você.","title":"Briefing e roteiro"},{"text":"Gravo e edito o conteúdo no formato combinado, com edição simplificada e olhar de quem vive o produto.","title":"Produção"},{"text":"Você recebe tudo com contrato, arquivos organizados no Drive e dentro do prazo: fotos em 7 dias, vídeos em 7 a 10 dias.","title":"Entrega"}],"texts":{"brandsBadge":"+300 marcas","brandsKicker":"Boas marcas. Histórias reais.","builderHeading":"Monte seu","builderHeadingAccent":"pacote","builderStep1":"1 · Escolha a base","builderStep2":"2 · Some extras","builderSubtitle":"Escolha a base, some os extras que quiser e veja o total na hora.","deadlinesPhotosLabel":"Fotos","deadlinesTitle":"Prazos de entrega","deadlinesVideosLabel":"Vídeos","featuredBadge":"Destaque","featuredHeading":"Vídeo em","featuredHeadingAccent":"destaque","finalHeading":"Sua marca na","finalHeadingAccent":"vida real","finalScript":"bora criar juntos?","finalText":"Me chama no WhatsApp ou no e-mail e a gente monta o conteúdo perfeito para a sua marca.","footerTagline":"Marilay Rodrigues da Silva · Influencer & UGC Creator · São Paulo Capital","formatsCardTitle":"Formatos que eu crio","formatsCta":"Ver pacotes e valores","formatsHeading":"Como eu impulsiono a","formatsHeadingAccent":"sua marca","formatsKicker":"formatos","galleryKicker":"galeria","heroCta":"Vem ver de perto","highlightText":"Cada formato é pensado para o seu objetivo: apresentar o produto, gerar desejo, responder dúvidas e levar meu público para a sua marca.","highlightTitle":"Sua marca em destaque","hotBadge":"Mais pedido","includedTitle":"O que está incluído","moreLink":"Mais de mim no Instagram","navAbout":"Essa sou eu","navEssence":"Nossa essência","navFormats":"Formatos","navPrices":"Pacotes e valores","navWork":"Meu trabalho","orderCta":"Fechar no WhatsApp","orderEmpty":"Escolha uma base e some extras para montar seu pacote.","orderTitle":"Seu pedido","packageCta":"Montar com este pacote","pricesHeading":"Escolha o seu","pricesHeadingAccent":"formato","pricesKicker":"pacotes e valores","ribbonWords":["Beleza","Vida real","UGC","Moda","Cabelo","Lifestyle","Skincare","Rotina"],"rightsText":"Direitos e prazos: contrato e arquivos organizados no Drive incluídos","sectionAbout":"Essa sou eu","sectionBrands":"Marcas","sectionEssence":"Nossa essência","sectionFeatured":"Vídeo em destaque","sectionFormats":"Formatos","sectionPrices":"Pacotes e valores","sectionSteps":"Como funciona","sectionWork":"Meu trabalho","seeLess":"Ver menos","seeMore":"Ver mais","siteName":"marilay","stepsHeading":"Processo em","stepsHeadingAccent":"3 passos","stepsKicker":"como funciona","topCta":"Bora criar?","totalLabel":"Total","workDivider":"Meu conteúdo","workEmpty":"Os vídeos desta categoria aparecem aqui assim que forem adicionados.","workHeading":"Ache o vídeo do","workHeadingAccent":"seu nicho","workKicker":"Conteúdo por nichos"},"theme":{"bodyFont":"archivo","colors":{"background":"#ffffff","onPrimary":"#ffffff","primary":"#ff2e7e","secondary":"#ffd9e9","soft":"#fff2f7","surface":"#ffffff","text":"#222020"},"displayFont":"bricolage","handFont":"gochi","headingScale":1,"motion":true,"scriptFont":"playfair","textScale":1}},"mediaUrls":{"media/image-1797098911338-wgpd016g.png":"assets/photos/image-1797098911338-wgpd016g.jpg","media/image-1797101227202-p42gwyq1.png":"assets/photos/image-1797101227202-p42gwyq1.jpg","media/image-1797101148465-1tlakg2j.png":"assets/photos/image-1797101148465-1tlakg2j.jpg","media/image-1797101768297-t68bat4d.png":"assets/photos/image-1797101768297-t68bat4d.jpg","media/image-1797101895542-eqyt37sw.jpeg":"assets/photos/image-1797101895542-eqyt37sw.jpg","media/image-1797101921628-gm2psm0a.png":"assets/photos/image-1797101921628-gm2psm0a.jpg","media/image-1797102119709-qhoh92j1.jpeg":"assets/photos/image-1797102119709-qhoh92j1.jpg","media/image-1797102282257-g81x4me7.jpeg":"assets/photos/image-1797102282257-g81x4me7.jpg","media/image-1797102469459-hhpolnry.jpeg":"assets/photos/image-1797102469459-hhpolnry.jpg","media/image-1797102503240-9jxxw915.jpeg":"assets/photos/image-1797102503240-9jxxw915.jpg","media/image-1797102513427-stdvq0zb.png":"assets/photos/image-1797102513427-stdvq0zb.jpg","media/image-1797102555448-pubw2psn.png":"assets/photos/image-1797102555448-pubw2psn.jpg","media/image-1797102882177-6v47ey0u.png":"assets/photos/image-1797102882177-6v47ey0u.jpg","media/image-1797102916277-ql5wyj9k.jpeg":"assets/photos/image-1797102916277-ql5wyj9k.jpg","media/image-1797102929395-cqaj8oib.png":"assets/photos/image-1797102929395-cqaj8oib.jpg","media/image-1797102941943-3kyyxd6z.png":"assets/photos/image-1797102941943-3kyyxd6z.jpg","media/image-1797101388422-rj89ikbz.jpeg":"assets/photos/image-1797101388422-rj89ikbz.jpg","media/image-1797103038322-y44neuan.png":"assets/photos/image-1797103038322-y44neuan.jpg","media/image-1797350472530-r2vmxguy.jpeg":"assets/photos/image-1797350472530-r2vmxguy.jpg","media/image-1797350515818-p1nyxzru.png":"assets/photos/image-1797350515818-p1nyxzru.jpg","media/image-1797350589166-m7tcvp0p.jpeg":"assets/photos/image-1797350589166-m7tcvp0p.jpg","media/image-1797350714418-udyfnkt6.jpeg":"assets/photos/image-1797350714418-udyfnkt6.jpg","media/image-1797350660947-bqaq4rg8.jpeg":"assets/photos/image-1797350660947-bqaq4rg8.jpg","media/image-1797350692588-o03pf50o.png":"assets/photos/image-1797350692588-o03pf50o.jpg","media/image-1797351421988-yntogw1o.png":"assets/photos/image-1797351421988-yntogw1o.jpg","media/image-1797350840959-85iokf7z.jpeg":"assets/photos/image-1797350840959-85iokf7z.jpg","media/cab-3-poster-frame.jpg":"assets/photos/cab-3-poster-frame.jpg","media/cab-4-poster-brae.jpg":"assets/photos/cab-4-poster-brae.jpg","media/image-1797104192357-2zhm57x0.jpeg":"assets/photos/image-1797104192357-2zhm57x0.jpg","media/image-1797104232063-bwno3avp.jpeg":"assets/photos/image-1797104232063-bwno3avp.jpg","media/vid-mxktgw81-4-poster-kerasys.jpg":"assets/photos/vid-mxktgw81-4-poster-kerasys.jpg","media/image-1797104287599-6k5c4uxf.jpeg":"assets/photos/image-1797104287599-6k5c4uxf.jpg","media/image-1797351859185-2f4kq6yp.jpeg":"assets/photos/image-1797351859185-2f4kq6yp.jpg","media/image-1797351919185-vbznu55t.jpeg":"assets/photos/image-1797351919185-vbznu55t.jpg","media/ski-3-poster-frame.jpg":"assets/photos/ski-3-poster-frame.jpg","media/image-1797352136546-ro5wmra5.jpeg":"assets/photos/image-1797352136546-ro5wmra5.jpg","media/image-1797104816289-kh3vn9f7.jpeg":"assets/photos/image-1797104816289-kh3vn9f7.jpg","media/ski-6-poster-frame.jpg":"assets/photos/ski-6-poster-frame.jpg","media/image-1797350150264-cplt7vaf.jpeg":"assets/photos/image-1797350150264-cplt7vaf.jpg","media/image-1797105042660-8rlraveu.jpeg":"assets/photos/image-1797105042660-8rlraveu.jpg","media/image-1797105090059-le43jkqe.jpeg":"assets/photos/image-1797105090059-le43jkqe.jpg","media/image-1797105127476-iuspku8l.jpeg":"assets/photos/image-1797105127476-iuspku8l.jpg","media/image-1797350345854-cc0enqsq.jpeg":"assets/photos/image-1797350345854-cc0enqsq.jpg","media/image-1797349972703-qw5vkx1l.jpeg":"assets/photos/image-1797349972703-qw5vkx1l.jpg","media/image-1797352302913-4vqemzh1.png":"assets/photos/image-1797352302913-4vqemzh1.jpg","media/image-1797352318152-xnyo2f3c.png":"assets/photos/image-1797352318152-xnyo2f3c.jpg","media/image-1797352336457-d6pzmd24.png":"assets/photos/image-1797352336457-d6pzmd24.jpg","media/image-1797105457629-8lcs6cmc.jpeg":"assets/photos/image-1797105457629-8lcs6cmc.jpg","media/image-1797352423545-zl9r2moz.jpeg":"assets/photos/image-1797352423545-zl9r2moz.jpg","media/image-1797352450640-pf4frtg0.jpeg":"assets/photos/image-1797352450640-pf4frtg0.jpg","media/image-1797105750570-xbu30xm8.jpeg":"assets/photos/image-1797105750570-xbu30xm8.jpg","media/image-1797105762202-07vkt361.jpeg":"assets/photos/image-1797105762202-07vkt361.jpg","media/image-1797105907443-wh58gj8e.jpeg":"assets/photos/image-1797105907443-wh58gj8e.jpg","media/image-1797105955653-5o7vswo4.jpeg":"assets/photos/image-1797105955653-5o7vswo4.jpg","media/image-1797106026062-l7vmsgvc.jpeg":"assets/photos/image-1797106026062-l7vmsgvc.jpg","media/image-1797106075009-4133oamk.jpeg":"assets/photos/image-1797106075009-4133oamk.jpg","media/image-1797106122616-tkz7ase1.jpeg":"assets/photos/image-1797106122616-tkz7ase1.jpg","media/image-1797352765849-82m5i2w2.jpeg":"assets/photos/image-1797352765849-82m5i2w2.jpg","media/image-1797352773465-y8aydll6.jpeg":"assets/photos/image-1797352773465-y8aydll6.jpg"},"updatedAt":"2026-12-15T16:41:20.721Z"};
+var DATA = SNAPSHOT;
+</script>
+<script>
+// player-core.ts
+async function fetchPiece(url) {
+  let lastError = null;
+  const variants = blobUrlVariants(url);
+  for (let attempt = 0;attempt < 3; attempt++) {
+    for (const variant of variants) {
+      try {
+        const res = await fetch(variant);
+        if (!res.ok)
+          throw new Error("piece failed");
+        return res;
+      } catch (error) {
+        lastError = error;
+      }
+    }
+    if (attempt < 2)
+      await new Promise((r) => setTimeout(r, 600 * 2 ** attempt));
+  }
+  throw lastError instanceof Error ? lastError : new Error("piece failed");
+}
+function joinChunks(chunkKeys, mimeType, onProgress) {
+  for (const [key, promise] of joinedVideoCache) {
+    if (key !== chunkKeys.join("|")) {
+      joinedVideoCache.delete(key);
+      promise.then((url) => URL.revokeObjectURL(url)).catch(() => {});
+    }
+  }
+  const cacheKey = chunkKeys.join("|");
+  const cached = joinedVideoCache.get(cacheKey);
+  if (cached)
+    return cached;
+  const promise = (async () => {
+    const urls = chunkUrlsForKeys(chunkKeys);
+    const parts = new Array(chunkKeys.length);
+    let done = 0;
+    let next = 0;
+    const worker = async () => {
+      while (next < chunkKeys.length) {
+        const index = next++;
+        const key = chunkKeys[index];
+        const url = key ? urls[key] : undefined;
+        if (!url)
+          throw new Error("missing piece");
+        const res = await fetchPiece(url);
+        parts[index] = await res.blob();
+        done++;
+        onProgress(done, chunkKeys.length);
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(4, chunkKeys.length) }, worker));
+    return URL.createObjectURL(new Blob(parts, { type: mimeType || "video/mp4" }));
+  })();
+  joinedVideoCache.set(cacheKey, promise);
+  promise.catch(() => joinedVideoCache.delete(cacheKey));
+  return promise;
+}
+function readU32(bytes, off) {
+  return (bytes[off] ?? 0) * 16777216 + ((bytes[off + 1] ?? 0) << 16) + ((bytes[off + 2] ?? 0) << 8) + (bytes[off + 3] ?? 0) >>> 0;
+}
+function boxTypeAt(bytes, off) {
+  return String.fromCharCode(bytes[off] ?? 0, bytes[off + 1] ?? 0, bytes[off + 2] ?? 0, bytes[off + 3] ?? 0);
+}
+function topBoxes(bytes) {
+  const boxes = [];
+  let off = 0;
+  while (off + 8 <= bytes.length && boxes.length < 16) {
+    let size = readU32(bytes, off);
+    let header = 8;
+    if (size === 1) {
+      size = readU32(bytes, off + 8) * 4294967296 + readU32(bytes, off + 12);
+      header = 16;
+    }
+    const type = boxTypeAt(bytes, off + 4);
+    if (size < header)
+      break;
+    boxes.push({ type, start: off, size, header });
+    if (type === "mdat" || type === "moov")
+      break;
+    off += size;
+  }
+  return boxes;
+}
+function codecsFromMoov(moov) {
+  const find = (needle) => {
+    outer:
+      for (let i = 0;i + needle.length <= moov.length; i++) {
+        for (let j = 0;j < needle.length; j++) {
+          if (moov[i + j] !== needle.charCodeAt(j))
+            continue outer;
+        }
+        return i;
+      }
+    return -1;
+  };
+  const avcC = find("avcC");
+  if (avcC < 0 || avcC + 8 > moov.length)
+    return null;
+  const hex = (b) => b.toString(16).padStart(2, "0");
+  const video = `avc1.${hex(moov[avcC + 5] ?? 0)}${hex(moov[avcC + 6] ?? 0)}${hex(moov[avcC + 7] ?? 0)}`;
+  if (find("mp4a") < 0)
+    return video;
+  let audio = "mp4a.40.2";
+  const esds = find("esds");
+  if (esds >= 0) {
+    const skipLength = (i) => {
+      while (i < moov.length && (moov[i] ?? 0) & 128)
+        i++;
+      return i + 1;
+    };
+    let i = esds + 8;
+    if (moov[i] === 3) {
+      i = skipLength(i + 1) + 3;
+      if (moov[i] === 4) {
+        i = skipLength(i + 1);
+        if (moov[i] === 64) {
+          i += 1 + 1 + 3 + 4 + 4;
+          if (moov[i] === 5) {
+            const objectType = (moov[skipLength(i + 1)] ?? 0) >> 3;
+            if (objectType > 0 && objectType < 32) {
+              audio = `mp4a.40.${objectType}`;
+            }
+          }
+        }
+      }
+    }
+  }
+  return `${video},${audio}`;
+}
+function durationFromMoov(moov) {
+  for (let i = 0;i + 4 <= moov.length; i++) {
+    if (boxTypeAt(moov, i) !== "mvhd")
+      continue;
+    const version = moov[i + 4] ?? 0;
+    const timescale = version === 1 ? readU32(moov, i + 24) : readU32(moov, i + 16);
+    const duration = version === 1 ? readU32(moov, i + 28) * 4294967296 + readU32(moov, i + 32) : readU32(moov, i + 20);
+    if (timescale > 0 && duration > 0)
+      return duration / timescale;
+    return 0;
+  }
+  return 0;
+}
+function childBoxes(bytes, start, end) {
+  const boxes = [];
+  let off = start;
+  while (off + 8 <= end) {
+    let size = readU32(bytes, off);
+    let header = 8;
+    if (size === 1) {
+      size = readU32(bytes, off + 8) * 4294967296 + readU32(bytes, off + 12);
+      header = 16;
+    } else if (size === 0) {
+      size = end - off;
+    }
+    if (size < header || off + size > end)
+      break;
+    boxes.push({ type: boxTypeAt(bytes, off + 4), start: off, size, header });
+    off += size;
+  }
+  return boxes;
+}
+function findBox(bytes, start, end, type) {
+  return childBoxes(bytes, start, end).find((b) => b.type === type) ?? null;
+}
+function boxBytes(bytes, box) {
+  return bytes.slice(box.start, box.start + box.size);
+}
+function makeBox(type, ...parts) {
+  const bodyLength = parts.reduce((sum, p) => sum + p.length, 0);
+  const out = new Uint8Array(8 + bodyLength);
+  const view = new DataView(out.buffer);
+  view.setUint32(0, out.length);
+  for (let i = 0;i < 4; i++)
+    out[4 + i] = type.charCodeAt(i);
+  let at = 8;
+  for (const part of parts) {
+    out.set(part, at);
+    at += part.length;
+  }
+  return out;
+}
+function u32s(...values) {
+  const out = new Uint8Array(values.length * 4);
+  const view = new DataView(out.buffer);
+  values.forEach((value, i) => view.setUint32(i * 4, value >>> 0));
+  return out;
+}
+function zeroDuration(box) {
+  const out = new Uint8Array(box);
+  const view = new DataView(out.buffer);
+  const type = boxTypeAt(out, 4);
+  const version = out[8] ?? 0;
+  if (type === "mvhd" || type === "mdhd") {
+    if (version === 1) {
+      view.setUint32(32, 0);
+      view.setUint32(36, 0);
+    } else {
+      view.setUint32(24, 0);
+    }
+  } else if (type === "tkhd") {
+    if (version === 1) {
+      view.setUint32(36, 0);
+      view.setUint32(40, 0);
+    } else {
+      view.setUint32(28, 0);
+    }
+  }
+  return out;
+}
+function parseTrack(moov, trak) {
+  const trakEnd = trak.start + trak.size;
+  const tkhd = findBox(moov, trak.start + trak.header, trakEnd, "tkhd");
+  const mdia = findBox(moov, trak.start + trak.header, trakEnd, "mdia");
+  if (!tkhd || !mdia)
+    return null;
+  const tkhdVersion = moov[tkhd.start + 8] ?? 0;
+  const trackId = readU32(moov, tkhd.start + (tkhdVersion === 1 ? 28 : 20));
+  const mdiaEnd = mdia.start + mdia.size;
+  const mdhd = findBox(moov, mdia.start + mdia.header, mdiaEnd, "mdhd");
+  const hdlr = findBox(moov, mdia.start + mdia.header, mdiaEnd, "hdlr");
+  const minf = findBox(moov, mdia.start + mdia.header, mdiaEnd, "minf");
+  if (!mdhd || !hdlr || !minf)
+    return null;
+  const mdhdVersion = moov[mdhd.start + 8] ?? 0;
+  const timescale = readU32(moov, mdhd.start + (mdhdVersion === 1 ? 28 : 20));
+  if (timescale <= 0)
+    return null;
+  const handler = boxTypeAt(moov, hdlr.start + 16);
+  const stbl = findBox(moov, minf.start + minf.header, minf.start + minf.size, "stbl");
+  if (!stbl)
+    return null;
+  const stblEnd = stbl.start + stbl.size;
+  const inner = (type) => findBox(moov, stbl.start + stbl.header, stblEnd, type);
+  const stts = inner("stts");
+  const stsz = inner("stsz");
+  const stsc = inner("stsc");
+  const stco = inner("stco") ?? inner("co64");
+  if (!stts || !stsz || !stsc || !stco)
+    return null;
+  const sampleCount = readU32(moov, stsz.start + 16);
+  if (sampleCount === 0 || sampleCount > 2000000)
+    return null;
+  const fixedSize = readU32(moov, stsz.start + 12);
+  const sizes = new Array(sampleCount);
+  for (let i = 0;i < sampleCount; i++) {
+    sizes[i] = fixedSize || readU32(moov, stsz.start + 20 + i * 4);
+  }
+  const durations = new Array(sampleCount).fill(0);
+  {
+    let index = 0;
+    const entries = readU32(moov, stts.start + 12);
+    for (let e = 0;e < entries && index < sampleCount; e++) {
+      const count = readU32(moov, stts.start + 16 + e * 8);
+      const delta = readU32(moov, stts.start + 20 + e * 8);
+      for (let i = 0;i < count && index < sampleCount; i++) {
+        durations[index++] = delta;
+      }
+    }
+  }
+  const ctos = new Array(sampleCount).fill(0);
+  const ctts = inner("ctts");
+  if (ctts) {
+    const version = moov[ctts.start + 8] ?? 0;
+    let index = 0;
+    const entries = readU32(moov, ctts.start + 12);
+    for (let e = 0;e < entries && index < sampleCount; e++) {
+      const count = readU32(moov, ctts.start + 16 + e * 8);
+      const raw = readU32(moov, ctts.start + 20 + e * 8);
+      const offset = version === 1 && raw >= 2147483648 ? raw - 4294967296 : raw;
+      for (let i = 0;i < count && index < sampleCount; i++) {
+        ctos[index++] = offset;
+      }
+    }
+  }
+  const syncSet = new Set;
+  const stss = inner("stss");
+  if (stss) {
+    const entries = readU32(moov, stss.start + 12);
+    for (let e = 0;e < entries; e++) {
+      syncSet.add(readU32(moov, stss.start + 16 + e * 4));
+    }
+  }
+  const chunkOffsets = [];
+  {
+    const entries = readU32(moov, stco.start + 12);
+    const is64 = stco.type === "co64";
+    for (let e = 0;e < entries; e++) {
+      chunkOffsets.push(is64 ? readU32(moov, stco.start + 16 + e * 8) * 4294967296 + readU32(moov, stco.start + 20 + e * 8) : readU32(moov, stco.start + 16 + e * 4));
+    }
+  }
+  const stscEntries = [];
+  {
+    const entries = readU32(moov, stsc.start + 12);
+    for (let e = 0;e < entries; e++) {
+      stscEntries.push({
+        firstChunk: readU32(moov, stsc.start + 16 + e * 12),
+        perChunk: readU32(moov, stsc.start + 20 + e * 12)
+      });
+    }
+  }
+  const offsets = new Array(sampleCount).fill(0);
+  {
+    let sample = 0;
+    for (let chunk = 0;chunk < chunkOffsets.length && sample < sampleCount; chunk++) {
+      let perChunk = 1;
+      for (const entry of stscEntries) {
+        if (entry.firstChunk <= chunk + 1)
+          perChunk = entry.perChunk;
+      }
+      let at = chunkOffsets[chunk] ?? 0;
+      for (let i = 0;i < perChunk && sample < sampleCount; i++) {
+        offsets[sample] = at;
+        at += sizes[sample] ?? 0;
+        sample++;
+      }
+    }
+    if (sample < sampleCount)
+      return null;
+  }
+  const isVideo = handler === "vide";
+  const samples = [];
+  let decodeTime = 0;
+  for (let i = 0;i < sampleCount; i++) {
+    const sync = !stss || syncSet.has(i + 1);
+    samples.push({
+      offset: offsets[i] ?? 0,
+      size: sizes[i] ?? 0,
+      duration: durations[i] ?? 0,
+      cto: ctos[i] ?? 0,
+      flags: sync ? 37748736 : 16842752,
+      decodeTime
+    });
+    decodeTime += durations[i] ?? 0;
+  }
+  return { trackId, timescale, isVideo, samples };
+}
+function buildInitSegment(moov) {
+  const mvhd = findBox(moov, 8, moov.length, "mvhd");
+  if (!mvhd)
+    return null;
+  const traks = childBoxes(moov, 8, moov.length).filter((b) => b.type === "trak");
+  if (traks.length === 0)
+    return null;
+  const trakBoxes = [];
+  const trexBoxes = [];
+  for (const trak of traks) {
+    const trakEnd = trak.start + trak.size;
+    const tkhd = findBox(moov, trak.start + trak.header, trakEnd, "tkhd");
+    const edts = findBox(moov, trak.start + trak.header, trakEnd, "edts");
+    const mdia = findBox(moov, trak.start + trak.header, trakEnd, "mdia");
+    if (!tkhd || !mdia)
+      return null;
+    const mdiaEnd = mdia.start + mdia.size;
+    const mdhd = findBox(moov, mdia.start + mdia.header, mdiaEnd, "mdhd");
+    const hdlr = findBox(moov, mdia.start + mdia.header, mdiaEnd, "hdlr");
+    const minf = findBox(moov, mdia.start + mdia.header, mdiaEnd, "minf");
+    if (!mdhd || !hdlr || !minf)
+      return null;
+    const minfEnd = minf.start + minf.size;
+    const mediaHeader = findBox(moov, minf.start + minf.header, minfEnd, "vmhd") ?? findBox(moov, minf.start + minf.header, minfEnd, "smhd") ?? findBox(moov, minf.start + minf.header, minfEnd, "nmhd");
+    const dinf = findBox(moov, minf.start + minf.header, minfEnd, "dinf");
+    const stbl = findBox(moov, minf.start + minf.header, minfEnd, "stbl");
+    if (!mediaHeader || !dinf || !stbl)
+      return null;
+    const stsd = findBox(moov, stbl.start + stbl.header, stbl.start + stbl.size, "stsd");
+    if (!stsd)
+      return null;
+    const emptyStbl = makeBox("stbl", boxBytes(moov, stsd), makeBox("stts", u32s(0, 0)), makeBox("stsc", u32s(0, 0)), makeBox("stsz", u32s(0, 0, 0)), makeBox("stco", u32s(0, 0)));
+    const newMinf = makeBox("minf", boxBytes(moov, mediaHeader), boxBytes(moov, dinf), emptyStbl);
+    const newMdia = makeBox("mdia", zeroDuration(boxBytes(moov, mdhd)), boxBytes(moov, hdlr), newMinf);
+    trakBoxes.push(makeBox("trak", zeroDuration(boxBytes(moov, tkhd)), ...edts ? [boxBytes(moov, edts)] : [], newMdia));
+    const tkhdVersion = moov[tkhd.start + 8] ?? 0;
+    const trackId = readU32(moov, tkhd.start + (tkhdVersion === 1 ? 28 : 20));
+    trexBoxes.push(makeBox("trex", u32s(0, trackId, 1, 0, 0, 0)));
+  }
+  const ftypBody = new Uint8Array(24);
+  ftypBody.set(new TextEncoder().encode("iso6"), 0);
+  new DataView(ftypBody.buffer).setUint32(4, 1);
+  ftypBody.set(new TextEncoder().encode("isomiso6avc1mp41"), 8);
+  const ftyp = makeBox("ftyp", ftypBody);
+  const mvex = makeBox("mvex", makeBox("mehd", u32s(0, 0)), ...trexBoxes);
+  const newMoov = makeBox("moov", zeroDuration(boxBytes(moov, mvhd)), ...trakBoxes, mvex);
+  const init = new Uint8Array(ftyp.length + newMoov.length);
+  init.set(ftyp, 0);
+  init.set(newMoov, ftyp.length);
+  return init.buffer;
+}
+function buildSegments(tracks) {
+  const primary = tracks.find((t) => t.isVideo) ?? tracks[0];
+  if (!primary)
+    return [];
+  const window = primary.timescale;
+  const maxWindow = primary.timescale * 4;
+  const boundaries = [0];
+  let segmentStartTime = 0;
+  let segmentBytes = 0;
+  for (let i = 1;i < primary.samples.length; i++) {
+    const sample = primary.samples[i];
+    if (!sample)
+      continue;
+    segmentBytes += sample.size;
+    const elapsed = sample.decodeTime - segmentStartTime;
+    const sync = (sample.flags & 65536) === 0;
+    if (elapsed >= window && sync || elapsed >= maxWindow || segmentBytes > 24 * 1024 * 1024) {
+      boundaries.push(i);
+      segmentStartTime = sample.decodeTime;
+      segmentBytes = 0;
+    }
+  }
+  boundaries.push(primary.samples.length);
+  const pointers = tracks.map(() => 0);
+  const segments = [];
+  for (let s = 0;s + 1 < boundaries.length; s++) {
+    const from = boundaries[s] ?? 0;
+    const to = boundaries[s + 1] ?? 0;
+    const startSec = (primary.samples[from]?.decodeTime ?? 0) / primary.timescale;
+    const endSec = to < primary.samples.length ? (primary.samples[to]?.decodeTime ?? 0) / primary.timescale : Number.POSITIVE_INFINITY;
+    const perTrack = tracks.map((track, trackIndex) => {
+      if (track === primary) {
+        pointers[trackIndex] = to;
+        return track.samples.slice(from, to);
+      }
+      const start = pointers[trackIndex] ?? 0;
+      let end = start;
+      while (end < track.samples.length) {
+        const sample = track.samples[end];
+        if (!sample)
+          break;
+        if (sample.decodeTime / track.timescale >= endSec)
+          break;
+        end++;
+      }
+      pointers[trackIndex] = end;
+      return track.samples.slice(start, end);
+    });
+    let minOffset = Number.POSITIVE_INFINITY;
+    let maxEnd = 0;
+    for (const samples of perTrack) {
+      for (const sample of samples) {
+        minOffset = Math.min(minOffset, sample.offset);
+        maxEnd = Math.max(maxEnd, sample.offset + sample.size);
+      }
+    }
+    if (Number.isFinite(minOffset)) {
+      segments.push({ perTrack, minOffset, maxEnd });
+    }
+  }
+  return segments;
+}
+function buildSegment(tracks, segment, sequence, readBytes) {
+  const trafSizes = segment.perTrack.map((samples) => samples.length === 0 ? 0 : 8 + 16 + 20 + 8 + 4 + 4 + 4 + samples.length * 16);
+  const moofSize = 8 + 16 + trafSizes.reduce((sum, size) => sum + size, 0);
+  const mdatHeader = 8;
+  let dataAt = moofSize + mdatHeader;
+  const trafs = [];
+  const mdatParts = [];
+  segment.perTrack.forEach((samples, trackIndex) => {
+    if (samples.length === 0)
+      return;
+    const track = tracks[trackIndex];
+    if (!track)
+      return;
+    const first = samples[0];
+    if (!first)
+      return;
+    const trun = new Uint8Array(8 + 4 + 4 + 4 + samples.length * 16);
+    const trunView = new DataView(trun.buffer);
+    trunView.setUint32(0, trun.length);
+    trun.set(new TextEncoder().encode("trun"), 4);
+    trunView.setUint32(8, 16781057);
+    trunView.setUint32(12, samples.length);
+    trunView.setInt32(16, dataAt);
+    samples.forEach((sample, i) => {
+      const at = 20 + i * 16;
+      trunView.setUint32(at, sample.duration);
+      trunView.setUint32(at + 4, sample.size);
+      trunView.setUint32(at + 8, sample.flags);
+      trunView.setInt32(at + 12, sample.cto);
+      mdatParts.push(readBytes(sample.offset, sample.size));
+      dataAt += sample.size;
+    });
+    const tfhd = makeBox("tfhd", u32s(131072, track.trackId));
+    const tfdtBody = new Uint8Array(12);
+    const tfdtView = new DataView(tfdtBody.buffer);
+    tfdtView.setUint32(0, 16777216);
+    tfdtView.setUint32(4, Math.floor(first.decodeTime / 4294967296));
+    tfdtView.setUint32(8, first.decodeTime >>> 0);
+    trafs.push(makeBox("traf", tfhd, makeBox("tfdt", tfdtBody), trun));
+  });
+  const moof = makeBox("moof", makeBox("mfhd", u32s(0, sequence)), ...trafs);
+  const mdatLength = mdatHeader + mdatParts.reduce((sum, part) => sum + part.length, 0);
+  const out = new Uint8Array(moof.length + mdatLength);
+  out.set(moof, 0);
+  const view = new DataView(out.buffer);
+  view.setUint32(moof.length, mdatLength);
+  out.set(new TextEncoder().encode("mdat"), moof.length + 4);
+  let at = moof.length + mdatHeader;
+  for (const part of mdatParts) {
+    out.set(part, at);
+    at += part.length;
+  }
+  return out.buffer;
+}
+async function planStream(chunkUrls, sizeBytes) {
+  const firstUrl = chunkUrls[0];
+  if (!firstUrl)
+    return null;
+  const prefetched = new Map;
+  const lastIndex = chunkUrls.length - 1;
+  const wanted = [...new Set([0, 1, lastIndex])].filter((i) => i >= 0 && i < chunkUrls.length);
+  const fetched = await Promise.all(wanted.map(async (index) => {
+    const url = chunkUrls[index];
+    if (!url)
+      throw new Error("missing piece");
+    return { index, buffer: await (await fetchPiece(url)).arrayBuffer() };
+  }));
+  for (const { index, buffer } of fetched)
+    prefetched.set(index, buffer);
+  const first = prefetched.get(0);
+  if (!first)
+    return null;
+  const firstBytes = new Uint8Array(first);
+  const boxes = topBoxes(firstBytes);
+  let moov = null;
+  const moovBox = boxes.find((b) => b.type === "moov");
+  if (moovBox && moovBox.start + moovBox.size <= firstBytes.length) {
+    moov = firstBytes.slice(moovBox.start, moovBox.start + moovBox.size);
+  } else {
+    if (sizeBytes <= 0)
+      return null;
+    let tail = new Uint8Array(0);
+    let tailStart = sizeBytes;
+    for (let back = 1;back <= Math.min(4, chunkUrls.length) && !moov; back++) {
+      const index = chunkUrls.length - back;
+      let pieceBuffer = prefetched.get(index);
+      if (!pieceBuffer) {
+        const url = chunkUrls[index];
+        if (!url)
+          return null;
+        pieceBuffer = await (await fetchPiece(url)).arrayBuffer();
+        prefetched.set(index, pieceBuffer);
+      }
+      const piece = new Uint8Array(pieceBuffer);
+      const merged = new Uint8Array(piece.length + tail.length);
+      merged.set(piece, 0);
+      merged.set(tail, piece.length);
+      tail = merged;
+      tailStart = sizeBytes - tail.length;
+      for (let i = 0;i + 8 <= tail.length; i++) {
+        if (boxTypeAt(tail, i + 4) !== "moov")
+          continue;
+        let size = readU32(tail, i);
+        if (size === 1) {
+          size = readU32(tail, i + 8) * 4294967296 + readU32(tail, i + 12);
+        }
+        if (size < 8 || tailStart + i + size !== sizeBytes)
+          continue;
+        moov = tail.slice(i, i + size);
+        break;
+      }
+      if (tail.length >= sizeBytes)
+        break;
+    }
+  }
+  if (!moov)
+    return null;
+  for (const index of [...prefetched.keys()]) {
+    if (index > 1)
+      prefetched.delete(index);
+  }
+  const codecs = codecsFromMoov(moov);
+  if (!codecs)
+    return null;
+  const traks = childBoxes(moov, 8, moov.length).filter((b) => b.type === "trak");
+  const tracks = [];
+  for (const trak of traks) {
+    const track = parseTrack(moov, trak);
+    if (!track)
+      return null;
+    tracks.push(track);
+  }
+  if (tracks.length === 0)
+    return null;
+  const initSegment = buildInitSegment(moov);
+  if (!initSegment)
+    return null;
+  const segments = buildSegments(tracks);
+  if (segments.length === 0)
+    return null;
+  return {
+    codecs,
+    duration: durationFromMoov(moov),
+    initSegment,
+    tracks,
+    segments,
+    prefetched
+  };
+}
+var warmStreams = new Map;
+var MAX_WARM_STREAMS = 5;
+function prefetchAllowed() {
+  const connection = navigator.connection;
+  if (!connection)
+    return true;
+  if (connection.saveData)
+    return false;
+  return connection.effectiveType !== "slow-2g" && connection.effectiveType !== "2g";
+}
+function warmStream(video) {
+  const key = video.chunkKeys.join("|");
+  const existing = warmStreams.get(key);
+  if (existing) {
+    warmStreams.delete(key);
+    warmStreams.set(key, existing);
+    return existing;
+  }
+  const promise = (async () => {
+    const urls = chunkUrlsForKeys(video.chunkKeys);
+    const chunkUrls = video.chunkKeys.map((k) => urls[k] ?? "");
+    if (chunkUrls.some((u) => !u))
+      throw new Error("missing");
+    const plan = video.mimeType === "video/webm" ? null : await planStream(chunkUrls, video.sizeBytes);
+    return { chunkUrls, plan };
+  })();
+  warmStreams.set(key, promise);
+  while (warmStreams.size > MAX_WARM_STREAMS) {
+    const oldest = warmStreams.keys().next().value;
+    if (oldest === undefined || oldest === key)
+      break;
+    warmStreams.delete(oldest);
+  }
+  promise.catch(() => {
+    if (warmStreams.get(key) === promise)
+      warmStreams.delete(key);
+  });
+  return promise;
+}
+globalThis.__player = { fetchPiece, joinChunks, warmStream, prefetchAllowed, buildSegment };
+
+</script>
+<script>
+"use strict";
+/* ---------- media URLs ----------
+   Photos/posters/video pieces live as blobs in Mari's saved editor
+   (portfolio-marilay-salvo). This public page reads them from that
+   sibling space; the variants cover the local daemon route and the
+   shared-link route, in order. */
+var BLOB_BASES = [
+  "../portfolio-marilay-salvo/blobs/",
+  "/spaces/v2/portfolio-marilay-salvo/blobs/",
+  "./blobs/"
+];
+function blobId(key) {
+  return btoa(key).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function blobUrl(key) {
+  if (!key) return "";
+  var known = DATA.mediaUrls && DATA.mediaUrls[key];
+  if (known) return known;
+  return "";
+}
+function blobUrlVariants(url) {
+  var marker = "/blobs/";
+  var at = url.indexOf(marker);
+  if (at < 0) return [url];
+  var id = url.slice(at + marker.length);
+  var out = [];
+  for (var i = 0; i < BLOB_BASES.length; i++) {
+    var v = BLOB_BASES[i] + id;
+    if (out.indexOf(v) < 0) out.push(v);
+  }
+  if (out.indexOf(url) < 0) out.unshift(url);
+  return out;
+}
+function chunkUrlsForKeys(keys) {
+  var urls = {};
+  keys.forEach(function (k) { urls[k] = blobUrl(k); });
+  return urls;
+}
+/* Image fallback: if the first blob base does not answer (shared-link
+   route), walk the other bases before giving up. */
+document.addEventListener("error", function (e) {
+  var img = e.target;
+  if (!img || img.tagName !== "IMG" || !img.dataset.blobKey) return;
+  var step = Number(img.dataset.blobStep || 0) + 1;
+  return;
+  img.dataset.blobStep = String(step);
+  img.src = BLOB_BASES[step] + blobId(img.dataset.blobKey);
+}, true);
+
+/* ---------- helpers ---------- */
+function esc(v) {
+  return String(v == null ? "" : v)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+function fmt(n) {
+  return Number(n || 0).toLocaleString("pt-BR", {
+    style: "currency", currency: "BRL", maximumFractionDigits: 0
+  });
+}
+function waLink(digits, text) {
+  return "https://wa.me/" + digits + "?text=" + encodeURIComponent(text);
+}
+function posStyle(pos) {
+  if (!pos) return "";
+  var s = "object-position:" + pos.x + "% " + pos.y + "%;";
+  if (pos.zoom > 1) {
+    s += "transform:scale(" + pos.zoom + ");transform-origin:" + pos.x + "% " + pos.y + "%;";
+  }
+  return s;
+}
+function photoImg(key, alt, pos, cls, eager) {
+  if (!key) return "";
+  return '<img class="' + (cls || "fill-img") + '" src="' + esc(blobUrl(key)) + '"' +
+    ' data-blob-key="' + esc(key) + '" alt="' + esc(alt) + '"' +
+    ' loading="' + (eager ? "eager" : "lazy") + '" decoding="async"' +
+    (pos ? ' style="' + posStyle(pos) + '"' : "") + ">";
+}
+function displayTitle(video, fallback) {
+  var t = (video.title || "").trim();
+  if (!t || /\.mp4$/i.test(t)) return fallback;
+  return t;
+}
+function tag(num, label, light) {
+  return '<p class="tag' + (light ? " light" : "") + '"><span class="num">' + num +
+    "</span>" + esc(label) + '<span class="line"></span></p>';
+}
+var HEART = '<span class="heart" aria-hidden="true">&#10084;</span>';
+
+/* ---------- video registry + player ---------- */
+var VIDEOS = {};
+function registerVideo(video, categoryName, position) {
+  VIDEOS[video.id] = { video: video, categoryName: categoryName, position: position || null };
+}
+function videoCard(video, categoryName, position, badge) {
+  registerVideo(video, categoryName, position);
+  var title = displayTitle(video, categoryName);
+  var poster = video.poster
+    ? '<img class="poster" src="' + esc(video.poster) + '" alt="" loading="lazy" decoding="async">'
+    : video.posterBlobKey
+    ? '<img class="poster" src="' + esc(blobUrl(video.posterBlobKey)) +
+      '" data-blob-key="' + esc(video.posterBlobKey) + '" alt="" loading="lazy" decoding="async"' +
+      (position ? ' style="' + posStyle(position) + '"' : "") + ">"
+    : "";
+  return '<div class="video-slot" data-video-id="' + esc(video.id) + '">' +
+    '<button type="button" class="play-btn" data-play="' + esc(video.id) + '"' +
+    ' aria-label="Assistir: ' + esc(title) + '">' + poster +
+    '<span class="play-overlay"><span class="play-circle" aria-hidden="true">&#9654;</span></span>' +
+    "</button>" +
+    (badge ? '<span class="badge-destaque">' + esc(badge) + "</span>" : "") +
+    "</div>";
+}
+var player = window.__player;
+function warmVideo(entry) { /* public copy: no preload; video loads on play */ }
+function setOverlay(slot, html) {
+  var btn = slot.querySelector(".play-btn");
+  if (!btn) return;
+  var overlay = btn.querySelector(".play-overlay");
+  if (overlay) overlay.innerHTML = html;
+}
+function showError(slot, entry) {
+  var title = displayTitle(entry.video, entry.categoryName);
+  slot.innerHTML =
+    '<button type="button" class="play-btn" data-play="' + esc(entry.video.id) + '"' +
+    ' aria-label="Tentar assistir de novo: ' + esc(title) + '">' +
+    (entry.video.posterBlobKey
+      ? '<img class="poster" src="' + esc(blobUrl(entry.video.posterBlobKey)) +
+        '" data-blob-key="' + esc(entry.video.posterBlobKey) + '" alt="" loading="lazy" decoding="async">'
+      : "") +
+    '<span class="play-overlay"><span class="play-circle" aria-hidden="true">&#9654;</span>' +
+    '<span class="play-msg">A conexão falhou. Toque para tentar de novo.</span></span></button>';
+}
+function mountVideoEl(slot, entry, src) {
+  var title = displayTitle(entry.video, entry.categoryName);
+  var poster = entry.video.posterBlobKey ? blobUrl(entry.video.posterBlobKey) : "";
+  slot.innerHTML =
+    '<video class="player" controls autoplay playsinline preload="auto"' +
+    ' aria-label="' + esc(title) + '"' +
+    (poster ? ' poster="' + esc(poster) + '"' : "") +
+    (entry.position ? ' style="' + posStyle(entry.position) + '"' : "") +
+    ' src="' + esc(src) + '"></video>';
+  return slot.querySelector("video");
+}
+function playJoined(slot, entry, resumeAt) {
+  setOverlay(slot,
+    '<span class="spinner" aria-hidden="true"></span>' +
+    '<span class="play-msg">Preparando o vídeo… 0%</span>' +
+    '<span class="progress" role="progressbar" aria-label="Carregando o vídeo">' +
+    '<i style="width:0%"></i></span>');
+  player.joinChunks(entry.video.chunkKeys, entry.video.mimeType, function (done, total) {
+    var pct = Math.round((done / total) * 100);
+    var msg = slot.querySelector(".play-msg");
+    var bar = slot.querySelector(".progress i");
+    if (msg) msg.textContent = "Preparando o vídeo… " + pct + "%";
+    if (bar) bar.style.width = pct + "%";
+  }).then(function (url) {
+    var el = mountVideoEl(slot, entry, url);
+    if (resumeAt > 0) {
+      el.addEventListener("loadedmetadata", function () {
+        el.currentTime = resumeAt;
+      }, { once: true });
+    }
+  }).catch(function () { showError(slot, entry); });
+}
+/* Feed fMP4 segments into a MediaSource as the pieces arrive, keeping
+   only a bounded window buffered — the same streaming the editor uses,
+   so a 600 MB+ original starts in seconds at original quality. */
+function streamInto(el, entry, chunkUrls, plan, resumeAt) {
+  var cancelled = false, started = false, restarting = false;
+  var mediaSource = el._mediaSource;
+  el.addEventListener("canplay", function () { started = true; });
+  function fail() {
+    if (cancelled || restarting) return;
+    cancelled = true;
+    var slot = el.closest(".video-slot");
+    if (slot) {
+      slot.innerHTML = videoCardInner(entry);
+      playJoined(slot, entry, started ? el.currentTime : resumeAt);
+    }
+  }
+  el.addEventListener("seeking", function () {
+    if (cancelled || restarting || !started) return;
+    var target = el.currentTime;
+    if (target < 1 || el.buffered.length === 0) return;
+    if (target < el.buffered.start(0) - 0.5) {
+      restarting = true;
+      var slot = el.closest(".video-slot");
+      if (slot) { slot.innerHTML = videoCardInner(entry); playVideo(slot, entry, target); }
+    }
+  });
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function run() {
+    await new Promise(function (resolve) {
+      if (mediaSource.readyState === "open") resolve();
+      else mediaSource.addEventListener("sourceopen", resolve, { once: true });
+    });
+    if (cancelled) return;
+    if (plan.duration > 0) {
+      try { mediaSource.duration = plan.duration; } catch (e) {}
+    }
+    var buffer = mediaSource.addSourceBuffer('video/mp4; codecs="' + plan.codecs + '"');
+    function append(data) {
+      return new Promise(function (resolve, reject) {
+        function onUpdate() { buffer.removeEventListener("updateend", onUpdate); resolve(); }
+        buffer.addEventListener("updateend", onUpdate);
+        buffer.addEventListener("error", function () { reject(new Error("append")); }, { once: true });
+        try { buffer.appendBuffer(data); }
+        catch (err) { buffer.removeEventListener("updateend", onUpdate); reject(err); }
+      });
+    }
+    function removeRange(start, end) {
+      return new Promise(function (resolve) {
+        if (end <= start || buffer.updating) { resolve(); return; }
+        function onUpdate() { buffer.removeEventListener("updateend", onUpdate); resolve(); }
+        buffer.addEventListener("updateend", onUpdate);
+        try { buffer.remove(start, end); }
+        catch (e) { buffer.removeEventListener("updateend", onUpdate); resolve(); }
+      });
+    }
+    function bufferedEnd() {
+      return el.buffered.length ? el.buffered.end(el.buffered.length - 1) : 0;
+    }
+    var bytesPerSecond = plan.duration > 0 && entry.video.sizeBytes > 0
+      ? entry.video.sizeBytes / plan.duration : 4 * 1024 * 1024;
+    var windowSeconds = Math.min(60, Math.max(6, (48 * 1024 * 1024) / bytesPerSecond));
+    async function releasePlayed() {
+      if (!el.buffered.length) return;
+      var keepFrom = Math.max(0, el.currentTime - 8);
+      var start = el.buffered.start(0);
+      if (keepFrom - start > 12) await removeRange(start, keepFrom);
+    }
+    async function appendWithRoom(data) {
+      for (;;) {
+        if (cancelled) return;
+        while (!cancelled && started &&
+               bufferedEnd() - el.currentTime > windowSeconds &&
+               el.currentTime >= (el.buffered.length ? el.buffered.start(0) : 0)) {
+          await releasePlayed();
+          await sleep(500);
+        }
+        if (cancelled) return;
+        try { await append(data); return; }
+        catch (err) {
+          var quota = err && err.name === "QuotaExceededError";
+          if (!quota) throw err;
+          var keepFrom = Math.max(0, el.currentTime - 2);
+          if (el.buffered.length && keepFrom > el.buffered.start(0)) {
+            await removeRange(el.buffered.start(0), keepFrom);
+          } else await sleep(800);
+        }
+      }
+    }
+    if (resumeAt > 0) el.currentTime = resumeAt;
+    await appendWithRoom(plan.initSegment);
+    var pieces = new Map(), nextPiece = 0, coveredUntil = 0;
+    var inflight = new Map();
+    function fetchAt(i) {
+      var cached = plan.prefetched.get(i);
+      if (cached) { plan.prefetched.delete(i); return Promise.resolve(cached); }
+      return player.fetchPiece(chunkUrls[i]).then(function (res) { return res.arrayBuffer(); });
+    }
+    function startFetch(i) {
+      if (i >= chunkUrls.length || inflight.has(i)) return;
+      var p = fetchAt(i);
+      p.catch(function () {});
+      inflight.set(i, p);
+    }
+    async function ensureBytes(until) {
+      while (coveredUntil < until && nextPiece < chunkUrls.length) {
+        if (cancelled) return;
+        startFetch(nextPiece); startFetch(nextPiece + 1); startFetch(nextPiece + 2);
+        var index = nextPiece;
+        var data = await inflight.get(index);
+        inflight.delete(index);
+        var bytes = new Uint8Array(data);
+        pieces.set(index, { start: coveredUntil, bytes: bytes });
+        coveredUntil += bytes.length;
+        nextPiece++;
+      }
+    }
+    function readBytes(offset, size) {
+      var out = new Uint8Array(size), done = 0;
+      pieces.forEach(function (piece) {
+        var pieceEnd = piece.start + piece.bytes.length;
+        if (pieceEnd <= offset || piece.start >= offset + size) return;
+        var from = Math.max(offset, piece.start);
+        var to = Math.min(offset + size, pieceEnd);
+        out.set(piece.bytes.subarray(from - piece.start, to - piece.start), from - offset);
+        done += to - from;
+      });
+      if (done !== size) throw new Error("missing sample bytes");
+      return out;
+    }
+    var segments = plan.segments;
+    for (var i = 0; i < segments.length; i++) {
+      if (cancelled) return;
+      await ensureBytes(segments[i].maxEnd);
+      if (cancelled) return;
+      var data = player.buildSegment(plan.tracks, segments[i], i + 1, readBytes);
+      await appendWithRoom(data);
+      await releasePlayed();
+      var nextMin = segments[i + 1] ? segments[i + 1].minOffset : Infinity;
+      pieces.forEach(function (piece, index) {
+        if (piece.start + piece.bytes.length <= nextMin) pieces.delete(index);
+      });
+    }
+    if (!cancelled && mediaSource.readyState === "open") {
+      try { mediaSource.endOfStream(); } catch (e) {}
+    }
+  }
+  run().catch(fail);
+}
+function videoCardInner(entry) {
+  var tmp = document.createElement("div");
+  tmp.innerHTML = videoCard(entry.video, entry.categoryName, entry.position);
+  return tmp.firstChild.innerHTML;
+}
+function playVideo(slot, entry, resumeAt) {
+  resumeAt = resumeAt || 0;
+  var video = entry.video;
+  if (video.source === "link" && video.url) {
+    window.open(video.url, "_blank", "noreferrer");
+    return;
+  }
+  mountVideoEl(slot, entry, video.src || ("assets/videos/" + video.id + ".mp4"));
+  return;
+  var Ctor = window.MediaSource || window.ManagedMediaSource;
+  if (video.mimeType === "video/webm" || !Ctor) { playJoined(slot, entry, resumeAt); return; }
+  setOverlay(slot,
+    '<span class="spinner" aria-hidden="true"></span>' +
+    '<span class="play-msg">Preparando o vídeo…</span>');
+  player.warmStream(video).then(function (warmed) {
+    if (!warmed.plan ||
+        !Ctor.isTypeSupported('video/mp4; codecs="' + warmed.plan.codecs + '"')) {
+      playJoined(slot, entry, resumeAt);
+      return;
+    }
+    var mediaSource = new Ctor();
+    var el = mountVideoEl(slot, entry, URL.createObjectURL(mediaSource));
+    el._mediaSource = mediaSource;
+    streamInto(el, entry, warmed.chunkUrls, warmed.plan, resumeAt);
+  }).catch(function () { playJoined(slot, entry, resumeAt); });
+}
+</script>
+<script>
+"use strict";
+/* ---------- page rendering (view-only) ---------- */
+var state = { activeCat: null, expanded: false, baseId: null, qty: {} };
+
+function heroHtml(c) {
+  var h = c.hero, contacts = c.contacts;
+  var badgeText = (h.badgeText || "").replace(/marila(?!y)/gi, function (m) {
+    return m === m.toUpperCase() ? "MARILAY" : "Marilay";
+  });
+  var lines = h.titleLines.map(function (line) {
+    var cls = line.accent ? "line accent" : line.outline ? "line outline" : "line";
+    return '<span class="' + cls + '">' + esc(line.text) + "</span>";
+  }).join("");
+  var niches = h.niches.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("");
+  var metrics = c.metrics.map(function (m, i) {
+    return '<li><div class="card lift metric reveal" style="transition-delay:' + i * 90 + 'ms">' +
+      '<p class="value"><span class="sr-only">' + esc(m.value) + '</span>' +
+      '<span aria-hidden="true" data-countup="' + esc(m.value) + '" data-delay="' + i * 140 + '">' +
+      esc(m.value) + "</span></p>" +
+      '<p class="label">' + esc(m.label) + "</p></div></li>";
+  }).join("");
+  return '<section class="hero" id="inicio">' +
+    '<span class="hero-giant" aria-hidden="true">MARILAY</span>' +
+    '<div class="wrap hero-grid"><div class="reveal">' +
+    '<p class="hero-kicker">' + HEART + esc(h.kicker) + "</p>" +
+    "<h1>" + lines + "</h1>" +
+    '<p class="hero-sub">' + esc(h.subtitle) + "</p>" +
+    '<div class="hero-ctas">' +
+    '<a class="btn btn-pink lift" href="#trabalho">' + esc(c.texts.heroCta) + ' <span aria-hidden="true">&#8600;</span></a>' +
+    '<a class="btn btn-white" href="' + esc(contacts.instagramUrl) + '" target="_blank" rel="noreferrer">' +
+    esc(contacts.instagram) + ' <span aria-hidden="true">&#8599;</span></a></div>' +
+    '<ul class="niches" aria-label="Meus nichos">' + niches + "</ul>" +
+    "</div>" +
+    '<div class="reveal" style="transition-delay:150ms"><div class="hero-photo-wrap">' +
+    '<div class="hero-photo">' + photoImg(h.photoBlobKey, "Foto da Marilay", h.photoPosition, "fill-img", true) + "</div>" +
+    '<span class="hero-star float-soft" aria-hidden="true">&#9733;</span>' +
+    '<div class="hero-badge" aria-hidden="true">' +
+    '<svg viewBox="0 0 100 100" class="spin-slow"><defs>' +
+    '<path id="badge-circle" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"></path></defs>' +
+    '<circle cx="50" cy="50" r="49" fill="#111111"></circle>' +
+    '<text fill="#ffffff" font-size="8" font-weight="600" letter-spacing="1">' +
+    '<textPath href="#badge-circle" textLength="232" lengthAdjust="spacingAndGlyphs">' +
+    esc(badgeText) + "</textPath></text></svg>" +
+    '<span class="heart">&#10084;</span></div>' +
+    '<div class="hero-note"><p>' + esc(h.scriptLine) + "</p>" +
+    '<svg viewBox="0 0 60 40" width="56" height="36" fill="none" aria-hidden="true" style="margin-left:6rem">' +
+    '<path d="M4 4 C 22 26, 34 30, 52 30 M 44 22 L 53 31 L 42 36" stroke="#ff2e7e" stroke-width="3" ' +
+    'stroke-linecap="round" stroke-linejoin="round"></path></svg></div>' +
+    '<figure class="polaroid" style="margin:0"><div class="ph">' +
+    photoImg(h.polaroidBlobKey, "Foto da Marilay em polaroid", h.polaroidPosition) +
+    "</div><figcaption>" + esc(h.photoCaption) + "</figcaption></figure>" +
+    "</div></div></div>" +
+    '<div class="wrap metrics"><ul>' + metrics + "</ul></div></section>";
+}
+
+function tickerHtml(c) {
+  var words = c.texts.ribbonWords.filter(function (w) { return w.trim(); });
+  if (!words.length) return "";
+  function row(dup) {
+    return '<span class="ticker-row"' + (dup ? ' aria-hidden="true"' : "") + ">" +
+      words.map(function (w) {
+        return '<span class="ticker-item">' + esc(w) + HEART + "</span>";
+      }).join("") + "</span>";
+  }
+  return '<div class="ticker" aria-label="' + esc(words.join(", ")) + '">' +
+    '<div class="ticker-band"><div class="marquee-track fast">' +
+    row(false) + row(true) + "</div></div></div>";
+}
+
+function brandItem(brand, dup) {
+  var logo;
+  if (brand.logoBlobKey) {
+    logo = '<img src="' + esc(blobUrl(brand.logoBlobKey)) + '" data-blob-key="' +
+      esc(brand.logoBlobKey) + '" alt="Logo ' + esc(brand.name) + '" loading="lazy" decoding="async">';
+  } else if (brand.logoAsset) {
+    logo = '<img src="assets/brands/' + esc(brand.logoAsset) + '.jpg" alt="Logo ' +
+      esc(brand.name) + '" loading="lazy" decoding="async">';
+  } else {
+    logo = '<span style="display:flex;height:100%;align-items:center;justify-content:center;padding:0 .5rem;text-align:center;font-family:var(--font-display);font-weight:700">' +
+      esc(brand.name) + "</span>";
+  }
+  return '<figure class="brand"' + (dup ? ' aria-hidden="true"' : "") + '>' +
+    '<span class="ball" title="' + esc(brand.name) + '">' + logo + "</span>" +
+    "<figcaption>" + esc(brand.name) + "</figcaption></figure>";
+}
+function brandsHtml(c) {
+  var half = Math.ceil(c.brands.length / 2);
+  var rows = [c.brands.slice(0, half), c.brands.slice(half)].filter(function (r) { return r.length; });
+  var rowsHtml = rows.map(function (rowBrands, rowIdx) {
+    var withBadge = rowIdx === rows.length - 1;
+    function halfHtml(dup) {
+      var items = rowBrands.map(function (b) { return brandItem(b, dup); }).join("");
+      if (withBadge) {
+        items += '<figure class="brand"' + (dup ? ' aria-hidden="true"' : "") + '>' +
+          '<span class="ball total">' + esc(c.texts.brandsBadge) + "</span></figure>";
+      }
+      return '<span class="brand-half">' + items + "</span>";
+    }
+    var secs = Math.max(28, (rowBrands.length + (withBadge ? 1 : 0)) * 2.4);
+    return '<div class="marquee-track brand-track' + (rowIdx === 1 ? " reverse" : "") +
+      '" style="animation-duration:' + secs + 's">' + halfHtml(false) + halfHtml(true) + "</div>";
+  }).join("");
+  return '<section class="brands" id="marcas"><div class="wrap"><div class="reveal">' +
+    tag("01", c.texts.sectionBrands) +
+    '<p class="kicker-script">' + esc(c.texts.brandsKicker) + "</p>" +
+    '<h2 class="title">' + esc(c.brandsTitle) + "</h2></div></div>" +
+    '<div class="brand-rows" aria-label="Marcas que já confiaram">' + rowsHtml + "</div>" +
+    '<div class="wrap"><p class="brands-note">' + esc(c.brandsNote) + "</p></div></section>";
+}
+
+function aboutHtml(c) {
+  var a = c.about;
+  var floats = a.facts.slice(0, 2).map(function (f, i) {
+    var style = i === 0
+      ? "top:1.5rem;left:-.5rem;--tilt:-4deg"
+      : "bottom:6rem;left:-1rem;--tilt:3deg";
+    return '<span class="fact-float float-soft" style="' + style + '">' + esc(f) + "</span>";
+  }).join("");
+  return '<section class="about" id="sobre"><div class="wrap about-grid">' +
+    '<div class="about-photos reveal"><div class="about-main">' +
+    photoImg(a.photoBlobKey, "Foto da Marilay", a.photoPosition) + "</div>" +
+    floats +
+    '<div class="about-circle"><div class="in">' +
+    photoImg(a.photo2BlobKey, "Foto da Marilay", a.photo2Position) +
+    "</div></div></div>" +
+    '<div class="reveal">' + tag("02", c.texts.sectionAbout) +
+    '<p class="kicker-script">' + esc(a.scriptTitle) + "</p>" +
+    '<h2 class="title">' + esc(a.heading) + "</h2>" +
+    a.paragraphs.map(function (p) { return '<p class="body">' + esc(p) + "</p>"; }).join("") +
+    '<ul class="facts">' + a.facts.map(function (f) {
+      return "<li>" + HEART + esc(f) + "</li>";
+    }).join("") + "</ul>" +
+    '<a class="more-link" href="' + esc(c.contacts.instagramUrl) + '" target="_blank" rel="noreferrer">' +
+    esc(c.texts.moreLink) + ' <span aria-hidden="true">&#8599;</span></a>' +
+    "</div></div></section>";
+}
+
+function featuredHtml(c) {
+  var f = c.featured;
+  function hasVideo(v) {
+    return v && v.source !== "empty" && Boolean((v.url || "").trim() || v.blobKey || (v.chunkKeys || []).length);
+  }
+  var video = hasVideo(f.video) || !hasVideo(f.video2) ? f.video : f.video2;
+  return '<section class="dark featured" id="destaque"><div class="wrap featured-grid">' +
+    '<div class="reveal">' + tag("03", c.texts.sectionFeatured, true) +
+    '<h2 class="title">' + esc(c.texts.featuredHeading) + ' <span class="accent">' +
+    esc(c.texts.featuredHeadingAccent) + "</span></h2>" +
+    '<p class="kicker-script" style="color:var(--pink)">' + esc(f.scriptTitle) + "</p>" +
+    '<p class="body">' + esc(f.text) + "</p>" +
+    '<p class="vtitle">' + esc(displayTitle(video, "meu vídeo em destaque")) + "</p>" +
+    '<a class="more-link" href="' + esc(c.contacts.instagramUrl) + '" target="_blank" rel="noreferrer">' +
+    esc(c.texts.moreLink) + ' <span aria-hidden="true">&#8599;</span></a></div>' +
+    '<div class="reveal" style="transition-delay:150ms"><div class="featured-video-wrap">' +
+    '<span class="featured-ring spin-slower" aria-hidden="true"></span>' +
+    '<span class="featured-star float-soft" aria-hidden="true">&#9733;</span>' +
+    '<div class="video-frame">' + videoCard(video, "Destaque", f.position, c.texts.featuredBadge) + "</div>" +
+    "</div></div></div></section>";
+}
+
+function workHtml(c) {
+  return '<section class="dark" id="trabalho"><div class="wrap">' +
+    '<div class="reveal">' + tag("04", c.texts.sectionWork, true) +
+    '<p class="kicker-script">' + esc(c.texts.workKicker) + "</p>" +
+    '<h2 class="title">' + esc(c.texts.workHeading) + ' <span class="accent">' +
+    esc(c.texts.workHeadingAccent) + "</span></h2></div>" +
+    '<div class="tabs" role="tablist" aria-label="Categorias de vídeo" id="work-tabs"></div>' +
+    '<div id="work-body"></div>' +
+    "</div></section>";
+}
+function renderWork(c) {
+  var tabs = document.getElementById("work-tabs");
+  var body = document.getElementById("work-body");
+  if (!tabs || !body) return;
+  var active = c.categories.filter(function (cat) { return cat.id === state.activeCat; })[0] ||
+    c.categories[0];
+  if (!active) { body.innerHTML = ""; return; }
+  state.activeCat = active.id;
+  tabs.innerHTML = c.categories.map(function (cat) {
+    return '<button type="button" role="tab" class="tab" data-cat="' + esc(cat.id) +
+      '" aria-selected="' + (cat.id === active.id) + '">' + esc(cat.name) + "</button>";
+  }).join("");
+  var PAGE = 4;
+  var visible = state.expanded ? active.videos : active.videos.slice(0, PAGE);
+  var hidden = active.videos.length - visible.length;
+  var cards = visible.map(function (video) {
+    var name = displayTitle(video, active.name);
+    return '<li><div class="video-card lift">' + videoCard(video, active.name) +
+      '<span class="video-cat">' + esc(active.name) + "</span></div>" +
+      (name !== active.name ? '<p class="video-name">' + esc(name) + "</p>" : "") + "</li>";
+  }).join("");
+  body.innerHTML =
+    '<p class="work-cat">' + esc(active.name) + "</p>" +
+    '<div class="work-divider"><span class="line"></span><span class="pill">' +
+    esc(c.texts.workDivider) + '</span><span class="line"></span></div>' +
+    (active.videos.length
+      ? '<ul class="video-grid">' + cards + "</ul>"
+      : '<p style="margin-top:2rem;text-align:center;color:rgba(255,255,255,.7)">' +
+        esc(c.texts.workEmpty) + "</p>") +
+    (hidden > 0
+      ? '<div class="center"><button type="button" class="btn-ghost-light lift" id="work-more">' +
+        esc(c.texts.seeMore) + " (+" + hidden + ")</button></div>"
+      : state.expanded && active.videos.length > PAGE
+        ? '<div class="center"><button type="button" class="btn-ghost-light lift" id="work-less">' +
+          esc(c.texts.seeLess) + "</button></div>"
+        : "");
+  observeVideoSlots(body);
+}
+
+function essenceHtml(c) {
+  var e = c.essence;
+  return '<section id="essencia"><div class="wrap"><div class="reveal">' +
+    tag("05", c.texts.sectionEssence) +
+    '<p class="kicker-script">' + esc(e.scriptTitle) + "</p>" +
+    '<h2 class="title">' + esc(e.heading) + "</h2>" +
+    '<p class="lead">' + esc(e.text) + "</p></div>" +
+    '<ul class="pillars">' + e.pillars.map(function (p) {
+      return '<li><div class="card lift pillar">' + HEART + esc(p) + "</div></li>";
+    }).join("") + "</ul></div></section>";
+}
+
+function galleryHtml(c) {
+  var items = c.gallery.filter(function (g) { return g.blobKey; }).map(function (g) {
+    return '<li><figure style="margin:0"><div class="ph lift">' +
+      photoImg(g.blobKey, g.caption || "Foto de publicidade da Marilay", g.position) +
+      "</div>" + (g.caption ? "<figcaption>" + esc(g.caption) + "</figcaption>" : "") +
+      "</figure></li>";
+  }).join("");
+  return '<section><div class="wrap"><div class="reveal center-title">' +
+    '<p class="kicker-script">' + esc(c.texts.galleryKicker) + "</p>" +
+    '<h2 class="title">' + esc(c.galleryTitle) + "</h2></div>" +
+    '<ul class="gallery-grid">' + items + "</ul></div></section>";
+}
+
+function formatsHtml(c) {
+  var tx = c.texts;
+  return '<section class="soft" id="formatos"><div class="wrap"><div class="reveal">' +
+    tag("06", tx.sectionFormats) +
+    '<p class="kicker-script">' + esc(tx.formatsKicker) + "</p>" +
+    '<h2 class="title">' + esc(tx.formatsHeading) + ' <span class="accent">' +
+    esc(tx.formatsHeadingAccent) + "</span></h2></div>" +
+    '<div class="format-grid">' +
+    '<div class="card lift format-card"><span class="n">01</span><h3>' + esc(tx.includedTitle) + "</h3>" +
+    '<ul class="included">' + c.included.map(function (item) {
+      return '<li><span class="check" aria-hidden="true">&#10003;</span><span>' + esc(item) + "</span></li>";
+    }).join("") + "</ul></div>" +
+    '<div class="card lift format-card"><span class="n">02</span><h3>' + esc(tx.formatsCardTitle) + "</h3>" +
+    '<ul class="chips">' + c.boostFormats.map(function (f) {
+      return "<li>" + esc(f) + "</li>";
+    }).join("") + "</ul></div>" +
+    '<div class="card lift format-card"><span class="n">03</span><h3>' + esc(tx.deadlinesTitle) + "</h3>" +
+    '<div class="deadline"><span class="d-label">' + esc(tx.deadlinesPhotosLabel) + '</span>' +
+    '<p class="d-value">' + esc(c.deadlines.photos) + "</p></div>" +
+    '<div class="deadline"><span class="d-label">' + esc(tx.deadlinesVideosLabel) + '</span>' +
+    '<p class="d-value">' + esc(c.deadlines.videos) + "</p></div></div>" +
+    '<div class="card lift format-card" style="background:var(--pink-soft)"><span class="n">04</span>' +
+    "<h3>" + esc(tx.highlightTitle) + "</h3>" +
+    '<p class="body">' + esc(tx.highlightText) + "</p>" +
+    '<a class="more-link" href="#pacotes" style="color:var(--pink)">' + esc(tx.formatsCta) +
+    ' <span aria-hidden="true">&#8600;</span></a></div>' +
+    "</div></div></section>";
+}
+
+function stepsHtml(c) {
+  var tx = c.texts;
+  return '<section class="soft" style="padding-top:0"><div class="wrap"><div class="reveal">' +
+    tag("07", tx.sectionSteps) +
+    '<p class="kicker-script">' + esc(tx.stepsKicker) + "</p>" +
+    '<h2 class="title">' + esc(tx.stepsHeading) + ' <span class="accent">' +
+    esc(tx.stepsHeadingAccent) + "</span></h2></div>" +
+    '<ol class="steps">' + c.steps.map(function (step, i) {
+      return '<li><div class="step lift"><span class="n">' + (i + 1) + "</span>" +
+        "<h3>" + esc(step.title) + "</h3><p>" + esc(step.text) + "</p></div></li>";
+    }).join("") + "</ol></div></section>";
+}
+
+function priceSplit(c) {
+  var bases = c.prices.filter(function (p) { return p.kind === "base"; });
+  if (!bases.length) {
+    bases = ["pacote-instagram", "pacote-3-videos", "pacote-mensal"]
+      .map(function (id) {
+        return c.prices.filter(function (p) { return p.id === id; })[0];
+      }).filter(Boolean);
+  }
+  if (!bases.length) bases = c.prices.slice(0, 3);
+  var extras = c.prices.filter(function (p) { return bases.indexOf(p) < 0; });
+  return { bases: bases, extras: extras };
+}
+function pricesHtml(c) {
+  var tx = c.texts;
+  var split = priceSplit(c);
+  var hotIdx = split.bases.length >= 3 ? 1 : -1;
+  var cards = split.bases.map(function (p, i) {
+    var hot = i === hotIdx;
+    return '<li><div class="price-card lift' + (hot ? " hot" : "") + '">' +
+      (hot ? '<span class="hot-badge">' + esc(tx.hotBadge) + "</span>" : "") +
+      "<h3>" + esc(p.name) + "</h3>" +
+      '<p class="desc">' + esc(p.description) + "</p>" +
+      '<p class="amount">' + fmt(p.price) + "</p>" +
+      '<a class="choose" href="#montador" data-choose-base="' + esc(p.id) + '">' +
+      esc(tx.packageCta) + "</a></div></li>";
+  }).join("");
+  return '<section id="pacotes"><div class="wrap"><div class="reveal">' +
+    tag("08", tx.sectionPrices) +
+    '<p class="kicker-script">' + esc(tx.pricesKicker) + "</p>" +
+    '<h2 class="title">' + esc(tx.pricesHeading) + ' <span class="accent">' +
+    esc(tx.pricesHeadingAccent) + "</span></h2></div>" +
+    '<ul class="price-grid">' + cards + "</ul>" +
+    '<div class="builder" id="montador">' +
+    "<h3>" + esc(tx.builderHeading) + ' <span class="accent">' + esc(tx.builderHeadingAccent) + "</span></h3>" +
+    '<p class="sub">' + esc(tx.builderSubtitle) + "</p>" +
+    '<div class="builder-grid"><div>' +
+    '<p class="step-label">' + esc(tx.builderStep1) + "</p>" +
+    '<div class="base-options" role="radiogroup" aria-label="Pacote base" id="base-options"></div>' +
+    '<p class="step-label mt">' + esc(tx.builderStep2) + "</p>" +
+    '<ul class="extras" id="extra-options"></ul>' +
+    '<p class="rights"><strong>' + esc(tx.rightsText) + "</strong> · fotos em " +
+    esc(c.deadlines.photos) + " · vídeos em " + esc(c.deadlines.videos) + "</p>" +
+    "</div>" +
+    '<aside class="order" aria-label="Resumo do pedido" id="order-box"></aside>' +
+    "</div></div></div></section>";
+}
+function renderBuilder(c) {
+  var split = priceSplit(c);
+  if (!split.bases.filter(function (p) { return p.id === state.baseId; }).length) {
+    state.baseId = split.bases.length ? split.bases[0].id : null;
+  }
+  var base = split.bases.filter(function (p) { return p.id === state.baseId; })[0];
+  var baseBox = document.getElementById("base-options");
+  var extraBox = document.getElementById("extra-options");
+  var orderBox = document.getElementById("order-box");
+  if (!baseBox || !extraBox || !orderBox) return;
+  baseBox.innerHTML = split.bases.map(function (p) {
+    return '<button type="button" role="radio" class="base-option" data-base="' + esc(p.id) +
+      '" aria-checked="' + (base && p.id === base.id) + '">' +
+      '<span class="b-name">' + esc(p.name) + "</span>" +
+      '<span class="b-desc">' + esc(p.description) + "</span>" +
+      '<span class="b-price">' + fmt(p.price) + "</span></button>";
+  }).join("");
+  extraBox.innerHTML = split.extras.map(function (p) {
+    var n = state.qty[p.id] || 0;
+    return "<li><div><p class=\"e-name\">" + esc(p.name) + "</p>" +
+      '<p class="e-desc">' + esc(p.description) + " · " + fmt(p.price) + "</p></div>" +
+      '<div class="qty">' +
+      '<button type="button" data-qty="' + esc(p.id) + '" data-delta="-1"' +
+      (n === 0 ? " disabled" : "") + ' aria-label="Tirar um ' + esc(p.name) + '">&minus;</button>' +
+      '<span class="n" aria-label="Quantidade de ' + esc(p.name) + '">' + n + "</span>" +
+      '<button type="button" class="plus" data-qty="' + esc(p.id) + '" data-delta="1"' +
+      ' aria-label="Adicionar um ' + esc(p.name) + '">+</button>' +
+      "</div></li>";
+  }).join("");
+  var chosen = split.extras
+    .map(function (p) { return { item: p, n: state.qty[p.id] || 0 }; })
+    .filter(function (s) { return s.n > 0; });
+  var total = (base ? base.price : 0) +
+    chosen.reduce(function (sum, s) { return sum + s.item.price * s.n; }, 0);
+  var lines = [];
+  if (base) lines.push("• 1x " + base.name + " (" + base.description + ") — " + fmt(base.price));
+  chosen.forEach(function (s) {
+    lines.push("• " + s.n + "x " + s.item.name + " (" + s.item.description + ") — " + fmt(s.item.price * s.n));
+  });
+  var message = lines.length
+    ? "Oi, Mari! Montei um pacote no seu portfólio:\n" + lines.join("\n") +
+      "\nTotal: " + fmt(total) + "\nQuero fechar!"
+    : "Oi, Mari! Vi seus pacotes no portfólio e quero saber mais.";
+  var orderLines = "";
+  if (base) {
+    orderLines += "<li><span>1x " + esc(base.name) +
+      '<span class="d">' + esc(base.description) + "</span></span><span>" + fmt(base.price) + "</span></li>";
+  }
+  orderLines += chosen.map(function (s) {
+    return "<li><span>" + s.n + "x " + esc(s.item.name) +
+      '<span class="d">' + esc(s.item.description) + "</span></span><span>" +
+      fmt(s.item.price * s.n) + "</span></li>";
+  }).join("");
+  orderBox.innerHTML =
+    "<h4>" + esc(c.texts.orderTitle) + "</h4>" +
+    (orderLines ? "<ul>" + orderLines + "</ul>"
+                : '<p class="empty">' + esc(c.texts.orderEmpty) + "</p>") +
+    '<div class="total"><span class="t-label">' + esc(c.texts.totalLabel) + "</span>" +
+    '<span class="t-value">' + fmt(total) + "</span></div>" +
+    '<a class="close-wa lift" href="' + esc(waLink(c.contacts.whatsappDigits, message)) +
+    '" target="_blank" rel="noreferrer">' + esc(c.texts.orderCta) + "</a>";
+}
+
+
+function feedbacksHtml() {
+  var items = (window.FEEDBACKS || []).filter(function (f) {
+    return f && String(f.brand || "").trim() && String(f.text || "").trim();
+  });
+  var cards;
+  if (items.length) {
+    cards = items.map(function (f) {
+      var brand = String(f.brand).trim();
+      return '<li><article class="card lift feedback-card reveal">' +
+        '<span class="feedback-quote" aria-hidden="true">&ldquo;</span>' +
+        '<p class="feedback-text">' + esc(f.text) + "</p>" +
+        '<footer class="feedback-brand"><span class="feedback-avatar" aria-hidden="true">' +
+        esc(brand.charAt(0).toUpperCase()) + '</span><div>' +
+        '<p class="feedback-brand-name">' + esc(brand) + "</p>" +
+        (f.role ? '<p class="feedback-brand-role">' + esc(f.role) + "</p>" : "") +
+        "</div></footer></article></li>";
+    }).join("");
+  } else {
+    cards = [1, 2, 3].map(function (n) {
+      return '<li><article class="card lift feedback-card placeholder reveal" aria-label="Espaço editável para feedback de marca ' + n + '">' +
+        '<span class="feedback-quote" aria-hidden="true">&ldquo;</span>' +
+        '<span class="feedback-status">Espaço editável</span>' +
+        '<p class="feedback-text">Cole aqui um feedback real recebido de uma marca sobre o trabalho da Mari.</p>' +
+        '<footer class="feedback-brand"><span class="feedback-avatar" aria-hidden="true">&#10084;</span><div>' +
+        '<p class="feedback-brand-name">Nome da marca</p>' +
+        '<p class="feedback-brand-role">Equipe ou cargo (opcional)</p>' +
+        "</div></footer></article></li>";
+    }).join("");
+  }
+  return '<section class="feedbacks" id="feedbacks"><div class="wrap">' +
+    '<div class="reveal">' + tag("09", "Feedbacks") +
+    '<p class="kicker-script">boas marcas. histórias reais.</p>' +
+    '<h2 class="title">O que as marcas <span class="accent">dizem</span></h2>' +
+    '<p class="lead">Um espaço para registrar, com as palavras das próprias marcas, como foi criar comigo.</p></div>' +
+    '<ul class="feedback-grid">' + cards + "</ul>" +
+    (items.length ? "" : '<p class="feedback-note">Mari, preencha estes espaços pelo editor de atualização &#10084;</p>') +
+    "</div></section>";
+}
+
+function finalHtml(c) {
+  var tx = c.texts, contacts = c.contacts;
+  return '<section class="final"><div class="wrap"><div class="reveal">' +
+    '<p class="script" style="font-size:clamp(2rem,5vw,3rem);margin:0">' + esc(tx.finalScript) + "</p>" +
+    "<h2>" + esc(tx.finalHeading) + ' <span class="accent">' + esc(tx.finalHeadingAccent) + "</span></h2>" +
+    '<p class="body">' + esc(tx.finalText) + "</p>" +
+    '<div class="final-ctas">' +
+    '<a class="btn btn-white lift" href="' +
+    esc(waLink(contacts.whatsappDigits, "Oi, Mari! Vi seu portfólio e quero criar com você.")) +
+    '" target="_blank" rel="noreferrer">WhatsApp ' + esc(contacts.whatsappDisplay) + "</a>" +
+    '<a class="btn btn-outline-white" href="mailto:' + esc(contacts.email) + '">' +
+    esc(contacts.email) + "</a>" +
+    "</div></div></div></section>";
+}
+function footerHtml(c) {
+  var contacts = c.contacts;
+  return "<footer><div class=\"wrap footer-in\"><div>" +
+    '<p class="footer-logo">' + esc(c.texts.siteName) + ' <span class="heart">&#10084;</span></p>' +
+    '<p class="footer-tag">' + esc(c.texts.footerTagline) + "</p></div>" +
+    '<ul class="footer-links">' +
+    '<li><a href="' + esc(contacts.instagramUrl) + '" target="_blank" rel="noreferrer">Instagram ' +
+    esc(contacts.instagram) + "</a></li>" +
+    '<li><a href="' + esc(contacts.tiktokUrl) + '" target="_blank" rel="noreferrer">TikTok ' +
+    esc(contacts.tiktok) + "</a></li>" +
+    '<li><a href="mailto:' + esc(contacts.email) + '">' + esc(contacts.email) + "</a></li>" +
+    '<li><a href="' +
+    esc(waLink(contacts.whatsappDigits, "Oi, Mari! Vi seu portfólio e quero criar com você.")) +
+    '" target="_blank" rel="noreferrer">WhatsApp ' + esc(contacts.whatsappDisplay) + "</a></li>" +
+    "</ul></div></footer>";
+}
+function topBarHtml(c) {
+  var tx = c.texts;
+  var nav = [
+    ["#sobre", tx.navAbout], ["#trabalho", tx.navWork], ["#essencia", tx.navEssence],
+    ["#formatos", tx.navFormats], ["#pacotes", tx.navPrices], ["#feedbacks", "Feedbacks"]
+  ].map(function (item) {
+    return '<a href="' + item[0] + '">' + esc(item[1]) + "</a>";
+  }).join("");
+  return '<header class="topbar"><div class="topbar-in">' +
+    '<a class="logo" href="#inicio" aria-label="' + esc(tx.siteName) + ' — início">' +
+    esc(tx.siteName) + ' <span class="heart">&#10084;</span></a>' +
+    '<nav class="topnav" aria-label="Seções">' + nav + "</nav>" +
+    '<a class="top-cta" href="' +
+    esc(waLink(c.contacts.whatsappDigits, "Oi, Mari! Vi seu portfólio e quero criar com você.")) +
+    '" target="_blank" rel="noreferrer">' + esc(tx.topCta) +
+    ' <span aria-hidden="true">&#8599;</span></a>' +
+    "</div></header>";
+}
+
+function render() {
+  var c = DATA.content;
+  VIDEOS = {};
+  document.getElementById("app").innerHTML =
+    topBarHtml(c) + "<main>" +
+    heroHtml(c) + tickerHtml(c) + brandsHtml(c) + aboutHtml(c) +
+    featuredHtml(c) + workHtml(c) + essenceHtml(c) + galleryHtml(c) +
+    formatsHtml(c) + stepsHtml(c) + pricesHtml(c) + feedbacksHtml() + finalHtml(c) +
+    "</main>" + footerHtml(c);
+  renderWork(c);
+  renderBuilder(c);
+  observeReveals();
+  observeCountUps();
+  observeVideoSlots(document);
+}
+
+/* ---------- motion / warming ---------- */
+var revealObs = null;
+function observeReveals() {
+  if (revealObs) revealObs.disconnect();
+  var els = document.querySelectorAll(".reveal:not(.reveal-in)");
+  if (!("IntersectionObserver" in window)) {
+    els.forEach(function (el) { el.classList.add("reveal-in"); });
+    return;
+  }
+  revealObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("reveal-in");
+        revealObs.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "60px" });
+  els.forEach(function (el) { revealObs.observe(el); });
+}
+function countUp(el) {
+  var value = el.dataset.countup;
+  var delay = Number(el.dataset.delay || 0);
+  var match = value.match(/^(\D*?)(\d[\d.,]*)(.*)$/s);
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!match || reduced || !(DATA.content.theme && DATA.content.theme.motion)) {
+    el.textContent = value;
+    return;
+  }
+  var prefix = match[1] || "", raw = match[2] || "", suffix = match[3] || "";
+  var target, decimals = 0, grouped = false;
+  if (raw.indexOf(",") >= 0) {
+    decimals = (raw.split(",")[1] || "").length;
+    grouped = raw.indexOf(".") >= 0;
+    target = Number(raw.replace(/\./g, "").replace(",", "."));
+  } else if (/^\d{1,3}(\.\d{3})+$/.test(raw)) {
+    grouped = true;
+    target = Number(raw.replace(/\./g, ""));
+  } else {
+    decimals = (raw.split(".")[1] || "").length;
+    target = Number(raw);
+  }
+  if (!isFinite(target) || target <= 0) { el.textContent = value; return; }
+  function format(n) {
+    return prefix + (decimals > 0 || grouped
+      ? n.toLocaleString("pt-BR", {
+          minimumFractionDigits: decimals, maximumFractionDigits: decimals
+        })
+      : String(Math.round(n))) + suffix;
+  }
+  el.textContent = format(0);
+  var start = 0;
+  function tick(now) {
+    if (!start) start = now + delay;
+    var t = Math.min(1, Math.max(0, (now - start) / 1600));
+    var eased = 1 - Math.pow(1 - t, 3);
+    el.textContent = t >= 1 ? value : format(target * eased);
+    if (t < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+function observeCountUps() {
+  var els = document.querySelectorAll("[data-countup]");
+  if (!("IntersectionObserver" in window)) {
+    els.forEach(countUp);
+    return;
+  }
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        countUp(entry.target);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "40px" });
+  els.forEach(function (el) { obs.observe(el); });
+}
+function observeVideoSlots(root) {
+  var slots = root.querySelectorAll(".video-slot[data-video-id]");
+  if (!("IntersectionObserver" in window)) return;
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      obs.unobserve(entry.target);
+      var item = VIDEOS[entry.target.dataset.videoId];
+      if (item && player.prefetchAllowed()) warmVideo(item);
+    });
+  }, { rootMargin: "700px" });
+  slots.forEach(function (slot) { obs.observe(slot); });
+}
+
+/* ---------- interactions ---------- */
+document.addEventListener("click", function (e) {
+  var playBtn = e.target.closest("[data-play]");
+  if (playBtn) {
+    var slot = playBtn.closest(".video-slot");
+    var entry = VIDEOS[playBtn.dataset.play];
+    if (slot && entry) playVideo(slot, entry, 0);
+    return;
+  }
+  var tab = e.target.closest("[data-cat]");
+  if (tab) {
+    state.activeCat = tab.dataset.cat;
+    state.expanded = false;
+    renderWork(DATA.content);
+    return;
+  }
+  if (e.target.closest("#work-more")) {
+    state.expanded = true;
+    renderWork(DATA.content);
+    return;
+  }
+  if (e.target.closest("#work-less")) {
+    state.expanded = false;
+    renderWork(DATA.content);
+    return;
+  }
+  var choose = e.target.closest("[data-choose-base]");
+  if (choose) {
+    state.baseId = choose.dataset.chooseBase;
+    renderBuilder(DATA.content);
+    return;
+  }
+  var baseBtn = e.target.closest("[data-base]");
+  if (baseBtn) {
+    state.baseId = baseBtn.dataset.base;
+    renderBuilder(DATA.content);
+    return;
+  }
+  var qtyBtn = e.target.closest("[data-qty]");
+  if (qtyBtn && !qtyBtn.disabled) {
+    var id = qtyBtn.dataset.qty;
+    var next = (state.qty[id] || 0) + Number(qtyBtn.dataset.delta);
+    state.qty[id] = Math.max(0, Math.min(99, next));
+    renderBuilder(DATA.content);
+  }
+});
+["pointerover", "focusin", "touchstart"].forEach(function (type) {
+  document.addEventListener(type, function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-play]") : null;
+    if (btn) warmVideo(VIDEOS[btn.dataset.play]);
+  }, { passive: true });
+});
+
+/* Atualizações futuras: vídeos e feedbacks (editor.html, sem mudar o link) */
+window.FEEDBACKS = [];
+Promise.all([
+  fetch("extra-videos.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { return null; }),
+  fetch("feedbacks.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .catch(function () { return null; })
+]).then(function (results) {
+  var extra = results[0], feedbackData = results[1];
+  if (extra && Array.isArray(extra.videos)) {
+    extra.videos.forEach(function (v) {
+      var cat = DATA.content.categories.find(function (c) { return c.id === v.category; });
+      if (cat && v.src) cat.videos.push(v);
+    });
+  }
+  if (feedbackData && Array.isArray(feedbackData.feedbacks)) {
+    window.FEEDBACKS = feedbackData.feedbacks;
+  }
+}).then(function () { render(); });
+
+/* Public copy is a static snapshot of Mari's saved editor
+   (portfolio-marilay-salvo, untouched). It deliberately does NOT
+   fetch the editor live: new editor videos have no optimized file
+   in this bundle, and the refused shower poster must not return.
+   Updates: Mari edits in the editor, Muse republishes this same
+   slug/link from the saved content. */
+</script>
+</body>
+</html>

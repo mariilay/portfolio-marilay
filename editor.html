@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Atualizar — Portfólio Marilay</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#fff2f7;color:#222;margin:0;padding:1rem}
+main{max-width:34rem;margin:0 auto;background:#fff;border-radius:1rem;padding:1.25rem;box-shadow:0 4px 24px rgba(0,0,0,.08)}
+h1{color:#ff2e7e;font-size:1.4rem} label{display:block;font-weight:600;margin:1rem 0 .3rem}
+input,select,textarea{width:100%;box-sizing:border-box;padding:.7rem;border:1px solid #ddd;border-radius:.6rem;font:inherit}
+button{width:100%;margin-top:1.25rem;padding:.9rem;border:0;border-radius:.8rem;background:#ff2e7e;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+button:disabled{opacity:.5} #status{white-space:pre-wrap;margin-top:1rem} small{color:#666}
+textarea{min-height:8rem;resize:vertical}
+h2{color:#ff2e7e;font-size:1.25rem;margin-top:2.5rem;border-top:2px solid #ffd9e9;padding-top:1.5rem}
+video{width:100%;max-height:50vh;margin-top:.5rem;border-radius:.6rem;background:#000}
+</style>
+</head>
+<body>
+<main>
+<h1>Adicionar vídeo ao portfólio 💖</h1>
+<p>Escolha a categoria, o vídeo e publique. O link do portfólio continua o mesmo; o vídeo novo aparece nele em alguns minutos.</p>
+
+<label>Seu usuário do GitHub</label>
+<input id="owner" placeholder="ex.: marilay" autocomplete="username">
+<label>Nome do repositório</label>
+<input id="repo" placeholder="ex.: portfolio-marilay">
+<label>Chave de acesso do GitHub (token)</label>
+<input id="token" type="password" placeholder="cole aqui — fica só nesta aba">
+<small>Crie em github.com → Settings → Developer settings → Fine-grained tokens, só para este repositório, com permissão Contents: Read and write. Nunca compartilhe essa chave.</small>
+
+<label>Categoria</label>
+<select id="category">
+<option value="maquiagem">Maquiagem</option>
+<option value="cabelo">Cabelo</option>
+<option value="skincare">Skincare &amp; Autocuidado</option>
+<option value="moda">Moda &amp; Outfits</option>
+<option value="fragrancias">Fragrâncias</option>
+<option value="tiktok-shop">TikTok Shop</option>
+<option value="unboxing">Unboxing</option>
+<option value="viagens">Viagens</option>
+</select>
+
+<label>Título do vídeo</label>
+<input id="title" placeholder="ex.: Rotina de skincare">
+<label>Vídeo (MP4, de preferência até 25 MB)</label>
+<input id="file" type="file" accept="video/mp4,video/*">
+<video id="preview" controls playsinline hidden></video>
+<label>Capa (opcional — se não escolher, uso um frame do vídeo)</label>
+<input id="poster" type="file" accept="image/*">
+
+<button id="publish">Publicar no portfólio</button>
+<p id="status" role="status"></p>
+<h2>Adicionar feedback de marca 💬</h2>
+<p>Cole somente um feedback real que a marca enviou sobre o seu trabalho. Ele aparece na seção “O que as marcas dizem”, no mesmo link do portfólio.</p>
+<label>Nome da marca</label>
+<input id="feedback-brand" placeholder="ex.: nome da marca">
+<label>Equipe ou cargo (opcional)</label>
+<input id="feedback-role" placeholder="ex.: Equipe de marketing">
+<label>Feedback recebido</label>
+<textarea id="feedback-text" placeholder="Cole aqui as palavras da marca…"></textarea>
+<button id="publish-feedback">Publicar feedback no portfólio</button>
+<p id="feedback-status" role="status"></p>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+["owner","repo"].forEach(id => {
+  $(id).value = localStorage.getItem("portfolio-" + id) || "";
+  $(id).addEventListener("change", () => localStorage.setItem("portfolio-" + id, $(id).value.trim()));
+});
+$("file").addEventListener("change", () => {
+  const f = $("file").files[0];
+  if (f) { $("preview").src = URL.createObjectURL(f); $("preview").hidden = false; }
+});
+function slug(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"video";}
+function b64(buf){let s="";const b=new Uint8Array(buf);for(let i=0;i<b.length;i+=32768)s+=String.fromCharCode.apply(null,b.subarray(i,i+32768));return btoa(s);}
+async function api(path, opts){
+  const r = await fetch("https://api.github.com/repos/" + $("owner").value.trim() + "/" + $("repo").value.trim() + path, {
+    ...opts,
+    headers: { "Authorization": "Bearer " + $("token").value.trim(), "Accept": "application/vnd.github+json", ...(opts && opts.headers || {}) }
+  });
+  if (!r.ok) throw new Error("GitHub respondeu " + r.status + ": " + (await r.text()).slice(0,200));
+  return r.json();
+}
+async function putFile(path, buf, message, sha){
+  return api("/contents/" + path, { method: "PUT", body: JSON.stringify({ message, content: b64(buf), ...(sha ? {sha} : {}) }) });
+}
+async function posterFromVideo(file){
+  const v = document.createElement("video");
+  v.muted = true; v.playsInline = true; v.src = URL.createObjectURL(file);
+  await new Promise((res, rej) => { v.onloadedmetadata = res; v.onerror = rej; });
+  v.currentTime = Math.min(1, v.duration / 2 || 0);
+  await new Promise(res => { v.onseeked = res; });
+  const c = document.createElement("canvas");
+  const scale = Math.min(1, 540 / v.videoWidth);
+  c.width = Math.round(v.videoWidth * scale); c.height = Math.round(v.videoHeight * scale);
+  c.getContext("2d").drawImage(v, 0, 0, c.width, c.height);
+  return new Promise(res => c.toBlob(async b => res(await b.arrayBuffer()), "image/jpeg", .85));
+}
+$("publish").addEventListener("click", async () => {
+  const status = $("status"), btn = $("publish");
+  try {
+    const file = $("file").files[0];
+    if (!$("owner").value.trim() || !$("repo").value.trim() || !$("token").value.trim()) throw new Error("Preencha usuário, repositório e chave do GitHub.");
+    if (!file) throw new Error("Escolha o vídeo.");
+    if (file.size > 95 * 1024 * 1024) throw new Error("Vídeo maior que 95 MB: otimize/comprima antes (o ideal é até 25 MB pra abrir rápido pras marcas).");
+    btn.disabled = true;
+    const id = "novo-" + Date.now().toString(36) + "-" + slug($("title").value || file.name);
+    const videoPath = "assets/videos/novos/" + id + ".mp4";
+    const posterPath = "assets/photos/novos/" + id + ".jpg";
+    status.textContent = "Enviando o vídeo…";
+    await putFile(videoPath, await file.arrayBuffer(), "Adicionar vídeo " + id);
+    status.textContent = "Enviando a capa…";
+    const posterBuf = $("poster").files[0] ? await $("poster").files[0].arrayBuffer() : await posterFromVideo(file);
+    await putFile(posterPath, posterBuf, "Capa de " + id);
+    status.textContent = "Atualizando o portfólio…";
+    const current = await api("/contents/extra-videos.json");
+    const data = JSON.parse(decodeURIComponent(escape(atob(current.content.replace(/\n/g,"")))));
+    data.videos = data.videos || [];
+    data.videos.push({ id, title: $("title").value.trim(), category: $("category").value, src: videoPath, poster: posterPath, source: "upload", mimeType: "video/mp4", blobKey: "", chunkKeys: [], posterBlobKey: "", sizeBytes: file.size, url: "" });
+    await putFile("extra-videos.json", new TextEncoder().encode(JSON.stringify(data, null, 2)).buffer, "Publicar " + id + " no portfólio", current.sha);
+    status.textContent = "Pronto! 💖 O vídeo entra no mesmo link do portfólio em alguns minutos. Atualize a página pra conferir.";
+  } catch (e) {
+    status.textContent = "Não deu: " + e.message;
+  } finally { btn.disabled = false; }
+});
+
+$("publish-feedback").addEventListener("click", async () => {
+  const status = $("feedback-status"), btn = $("publish-feedback");
+  try {
+    if (!$("owner").value.trim() || !$("repo").value.trim() || !$("token").value.trim()) throw new Error("Preencha usuário, repositório e chave do GitHub no topo da página.");
+    const brand = $("feedback-brand").value.trim();
+    const text = $("feedback-text").value.trim();
+    if (!brand || !text) throw new Error("Preencha o nome da marca e o feedback recebido.");
+    btn.disabled = true;
+    status.textContent = "Publicando o feedback…";
+    const current = await api("/contents/feedbacks.json");
+    const data = JSON.parse(decodeURIComponent(escape(atob(current.content.replace(/\n/g,"")))));
+    data.feedbacks = data.feedbacks || [];
+    data.feedbacks.push({ brand, role: $("feedback-role").value.trim(), text });
+    await putFile("feedbacks.json", new TextEncoder().encode(JSON.stringify(data, null, 2)).buffer, "Adicionar feedback de " + brand, current.sha);
+    status.textContent = "Pronto! 💖 O feedback entra no mesmo link do portfólio em alguns minutos.";
+    $("feedback-brand").value = ""; $("feedback-role").value = ""; $("feedback-text").value = "";
+  } catch (e) {
+    status.textContent = "Não deu: " + e.message;
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
